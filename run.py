@@ -122,7 +122,7 @@ _SHARED: dict = {}
 
 
 def eur(facets, require_funding=False):
-    """Cached EURAXESS scrape. Returns records, or None if degraded."""
+    """Cached EURAXESS scrape. Returns records, or None on degraded/network failure."""
     key = (tuple(facets), require_funding)
     if key not in _EUR_CACHE:
         try:
@@ -131,6 +131,9 @@ def eur(facets, require_funding=False):
             _EUR_CACHE[key] = recs
         except euraxess.ScrapeValidationError as exc:
             print(f"  EURAXESS scrape degraded ({exc})", file=sys.stderr)
+            _EUR_CACHE[key] = None
+        except Exception as exc:  # network/DNS/etc. — never sink the whole run
+            print(f"  EURAXESS scrape failed ({type(exc).__name__}: {exc})", file=sys.stderr)
             _EUR_CACHE[key] = None
     return _EUR_CACHE[key]
 

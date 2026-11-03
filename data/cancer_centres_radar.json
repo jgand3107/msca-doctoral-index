@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-10-29T09:46:16+00:00",
+  "generated_at": "2026-11-03T09:11:37+00:00",
   "tier": "cancer-radar",
-  "count": 6,
+  "count": 7,
   "positions": [
     {
       "source": "EURAXESS",
@@ -29,7 +29,35 @@
       "centre": "CNIO",
       "city": "Madrid",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-10-29"
+      "last_seen": "2026-11-03"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "476161",
+      "title": "R1 Predoctoral Researcher (Cardiovascular Diseases Research Group)",
+      "organisation": "Vall d'Hebron Institute of Oncology (VHIO)",
+      "host_institution": "VHIR",
+      "country": "Spain",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, Spain, VHIR",
+      "research_field": "Biological sciences > Biology",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Other EU programme",
+      "programme_type": "",
+      "open_date": "2026-10-29",
+      "deadline": "2026-11-10T22:59:59+00:00",
+      "deadline_display": "10 Nov 2026 - 23:59 (Europe/Andorra)",
+      "start_date": "",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/476161",
+      "detail_available": "",
+      "centre": "Vall d'Hebron Institute of Oncology (VHIO)",
+      "city": "Barcelona",
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-11-03"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -57,7 +85,7 @@
       "detail_available": "yes",
       "centre": "IUCT-Oncopole / CRCT",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-10-29"
+      "last_seen": "2026-11-03"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -85,7 +113,7 @@
       "detail_available": "yes",
       "centre": "IUCT-Oncopole / CRCT",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-10-29"
+      "last_seen": "2026-11-03"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -113,7 +141,7 @@
       "detail_available": "yes",
       "centre": "IUCT-Oncopole / CRCT",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-10-29"
+      "last_seen": "2026-11-03"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -141,7 +169,7 @@
       "detail_available": "yes",
       "centre": "Centre Léon Bérard / CRCL",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-10-29"
+      "last_seen": "2026-11-03"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -169,7 +197,7 @@
       "detail_available": "yes",
       "centre": "Centre Léon Bérard / CRCL",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-10-29"
+      "last_seen": "2026-11-03"
     }
   ]
 }
