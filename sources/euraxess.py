@@ -250,6 +250,19 @@ def is_life_science(research_field: str) -> bool:
     return any(kw in low for kw in config.LIFE_SCIENCE_KEYWORDS)
 
 
+# EURAXESS employers routinely file postdoc vacancies under the R1 ("First
+# Stage Researcher") profile, so the profile facet alone leaks postdocs into
+# our PhD-only report. Reject any listing whose title advertises a postdoc.
+# Matches postdoc / post-doc / post doc / postdoctoral / (post-)doctorant;
+# never matches "predoctoral"/"predoc", which ARE wanted.
+_POSTDOC_RE = re.compile(r"\bpost[\s-]?doc", re.IGNORECASE)
+
+
+def is_postdoc(title: str) -> bool:
+    """True if the job title advertises a postdoc (not a PhD/predoctoral)."""
+    return bool(_POSTDOC_RE.search(title or ""))
+
+
 def _result_count(soup: BeautifulSoup) -> int | None:
     # The portal sometimes splits "Search results" and "(215)" into separate
     # tags, so match against the whole page text rather than a single node.
@@ -320,7 +333,13 @@ def scrape_validated(session: requests.Session | None = None,
         if not problems:
             if verbose and attempt > 1:
                 print(f"  succeeded on attempt {attempt}")
-            return records, expected_total
+            # Validation runs on the raw scrape; only now drop postdoc-titled
+            # listings that the portal mis-filed under the R1 profile facet.
+            kept = [r for r in records if not is_postdoc(r.get("title"))]
+            if verbose and len(kept) != len(records):
+                print(f"  dropped {len(records) - len(kept)} postdoc-titled "
+                      f"listing(s) mis-tagged R1")
+            return kept, expected_total
         if verbose:
             print(f"  attempt {attempt}/{attempts} rejected: {'; '.join(problems)}")
         if attempt < attempts:
