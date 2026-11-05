@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-03T09:11:37+00:00",
+  "generated_at": "2026-11-04T12:43:52.842140+00:00",
   "note": "status is estimated from expected windows, not a live confirmation",
   "schemes": [
     {
@@ -27,6 +27,19 @@
       "notes": "For researchers moving to Spain; accredited centres only.",
       "status": "open",
       "status_label": "Likely open now — deadline ~Feb 15"
+    },
+    {
+      "scheme": "IRB Barcelona International PhD Programme",
+      "organisation": "Institute for Research in Biomedicine (IRB Barcelona)",
+      "field": "Life sciences / biomedicine",
+      "countries": "ES",
+      "frequency": "Once a year",
+      "typical_opens": "September",
+      "typical_deadline": "Late January",
+      "url": "https://www.irbbarcelona.org/en/education/phd-programme",
+      "notes": "Annual cohort call on IRB's own portal (not EURAXESS); intake starts the following autumn.",
+      "status": "open",
+      "status_label": "Likely open now — deadline ~Jan 15"
     },
     {
       "scheme": "FPI predoctoral contracts",
