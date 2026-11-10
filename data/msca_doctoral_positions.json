@@ -1,34 +1,8 @@
 {
-  "generated_at": "2026-11-04T09:57:59+00:00",
+  "generated_at": "2026-11-10T12:48:31+00:00",
   "tier": "tab1-msca",
-  "count": 32,
+  "count": 31,
   "positions": [
-    {
-      "source": "EURAXESS",
-      "id": "469560",
-      "title": "PhD Position / Doctoral Candidate – SPACE-MEL (Project 101311007) MSCA Doctoral Networks",
-      "organisation": "Università degli Studi di Perugia",
-      "host_institution": "Department of Medicine and Surgery",
-      "country": "Italy",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, Italy, Department of Medicine and Surgery, Perugia, 06132, Perugia, Piazza l.Severi 1/8",
-      "research_field": "Biological sciences > Biology",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe - MSCA",
-      "programme_type": "MSCA",
-      "open_date": "2026-09-30",
-      "deadline": "2026-11-08T12:00:00+00:00",
-      "deadline_display": "8 Nov 2026 - 13:00 (Europe/Rome)",
-      "start_date": "",
-      "employment_type": "Temporary",
-      "hours_per_week": "",
-      "education_level": "Master Degree or equivalent",
-      "grant_agreement_number": "101311007",
-      "url": "https://euraxess.ec.europa.eu/jobs/469560",
-      "detail_available": "yes",
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
-    },
     {
       "source": "EURAXESS",
       "id": "472196",
@@ -53,7 +27,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/472196",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -79,7 +53,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/472768",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -105,7 +79,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471980",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -131,7 +105,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/469412",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -157,7 +131,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471776",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -183,7 +157,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471772",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -209,7 +183,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471742",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -235,7 +209,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471739",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -261,7 +235,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471737",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -287,7 +261,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471228",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -313,7 +287,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471226",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -339,7 +313,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471223",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -365,7 +339,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471220",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -391,7 +365,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471217",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -417,7 +391,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471213",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -443,7 +417,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/475533",
       "detail_available": "yes",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -469,7 +443,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/472396",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -495,7 +469,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474916",
       "detail_available": "yes",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -521,7 +495,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474624",
       "detail_available": "yes",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -547,7 +521,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471545",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -573,7 +547,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471538",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -599,7 +573,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/472771",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -625,7 +599,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/472760",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -651,7 +625,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/473066",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -675,9 +649,9 @@
       "education_level": "Master Degree or equivalent",
       "grant_agreement_number": "101227124",
       "url": "https://euraxess.ec.europa.eu/jobs/419721",
-      "detail_available": "yes",
+      "detail_available": "no",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -703,7 +677,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/468049",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -729,7 +703,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/470134",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -755,7 +729,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474822",
       "detail_available": "yes",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -781,7 +755,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476248",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -807,7 +781,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476187",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -833,7 +807,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474248",
       "detail_available": "yes",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     }
   ]
 }

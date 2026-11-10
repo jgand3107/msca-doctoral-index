@@ -1,407 +1,8 @@
 {
-  "generated_at": "2026-11-04T09:57:59+00:00",
+  "generated_at": "2026-11-10T12:48:31+00:00",
   "tier": "france-all",
-  "count": 138,
+  "count": 131,
   "positions": [
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15656",
-      "title": "Effets comparés et combinés de la musicothérapie et de l'exercice physique sur le syndrome vespéral et les paramètres psychophysiologiques chez des patients atteints de la maladie d'Alzheimer.",
-      "organisation": "Université Paris Nanterre",
-      "host_institution": "Laboratoire Interdisciplinaire de Neurosciences, Physiologie et Psychologie : Activité Physique et Santé",
-      "country": "France",
-      "city": "Nanterre Cedex",
-      "research_field": "Biologie, médecine et santé",
-      "researcher_profile": "PhD",
-      "funding_programme": "Programmes gouvernementaux hors France et Union Européenne",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "Nanterre cedex",
-      "open_date": "2026-11-02",
-      "deadline": "2026-11-05",
-      "deadline_display": "2026-11-05",
-      "start_date": "2026-10-01",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77478",
-      "detail_available": "yes",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "473217",
-      "title": "PhD student (M/F): Theoretical and statistical modeling of eco-evolutionary feedback loops from abundance-phenotype time series",
-      "organisation": "CNRS - National Center for Scientific Research",
-      "host_institution": "Évolution",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, Évolution, génomes, comportement et écologie, GIF SUR YVETTE",
-      "research_field": "Biological sciences Environmental science",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Not funded by a EU programme",
-      "programme_type": "",
-      "open_date": "2026-10-16",
-      "deadline": "2026-11-05T23:59:00+00:00",
-      "deadline_display": "5 Nov 2026 - 23:59 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/473217",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15659",
-      "title": "Au cœur du noyau cellulaire : analyse fonctionnelle de l'invasion nucléaire par Listeria monocytogenes",
-      "organisation": "Université Paris-Saclay GS Life Sciences and Health",
-      "host_institution": "MICALIS - Microbiologie de l'Alimentation au service de la santé humaine",
-      "country": "France",
-      "city": "Jouy En Josas Cedex",
-      "research_field": "Biologie, médecine et santé",
-      "researcher_profile": "PhD",
-      "funding_programme": "ANR",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "JOUY EN JOSAS CEDEX",
-      "open_date": "2026-11-02",
-      "deadline": "2026-11-06",
-      "deadline_display": "2026-11-06",
-      "start_date": "2027-02-01",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77242",
-      "detail_available": "yes",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15636",
-      "title": "Mécanismes cellulaires et de circuit de l'apprentissage dopaminergique chez la drosophile",
-      "organisation": "Université Paris-Saclay GS Life Sciences and Health",
-      "host_institution": "Institut des Neurosciences Paris-Saclay",
-      "country": "France",
-      "city": "Saclay",
-      "research_field": "Systems neuroscience",
-      "researcher_profile": "PhD",
-      "funding_programme": "ANR",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "Saclay",
-      "open_date": "2026-10-29",
-      "deadline": "2026-11-06",
-      "deadline_display": "2026-11-06",
-      "start_date": "2026-12-01",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77383",
-      "detail_available": "yes",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15426",
-      "title": "Étude de l’écologie microbienne et des risques sanitaires dans des aliments fermentés thaïlandais",
-      "organisation": "Université de Bretagne Occidentale",
-      "host_institution": "Laboratoire universitaire de biodiversité et écologie microbienne",
-      "country": "France",
-      "city": "Plouzane",
-      "research_field": "Biologie, médecine et santé",
-      "researcher_profile": "PhD",
-      "funding_programme": "Rémunération dédiée à la préparation du doctorat",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "PLOUZANE",
-      "open_date": "2026-10-05",
-      "deadline": "2026-11-06",
-      "deadline_display": "2026-11-06",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://amethis.doctorat.org/amethis-client/prd/candidater/3909",
-      "detail_available": "yes",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "473181",
-      "title": "Assessing Microbial Ecology and Food Safety Risks in Thaï Fermented Foods / Ecologie microbienne et risques sanitaires dans des aliments fermentés thaïlandais",
-      "organisation": "ABG - Association Bernard Gregory",
-      "host_institution": "Laboratoire Universitaire de Biodiversité et Ecologie Microbienne",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, Laboratoire Universitaire de Biodiversité et Ecologie Microbienne, Université de Bretagne Occidentale, Plouzané",
-      "research_field": "Agricultural sciences > Agronomics Biological sciences > Biology Environmental science > Ecology",
-      "researcher_profile": "Recognised Researcher (R2) Leading Researcher (R4) First Stage Researcher (R1) Established Researcher (R3)",
-      "funding_programme": "Not funded by a EU programme",
-      "programme_type": "",
-      "open_date": "2026-10-16",
-      "deadline": "2026-11-07T22:00:00+00:00",
-      "deadline_display": "7 Nov 2026 - 22:00 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/473181",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15616",
-      "title": "Contribution des noyaux et des mitochondries dérivées des cellules souches musculaires adultes à l'homéostasie et la plasticité de la fibre musculaire",
-      "organisation": "Université Claude Bernard Lyon 1",
-      "host_institution": "PGNM - PATHOPHYSIOLOGIE ET GENETIQUE DU NEURONE ET DU MUSCLE",
-      "country": "France",
-      "city": "Lyon",
-      "research_field": "Biologie, médecine et santé",
-      "researcher_profile": "PhD",
-      "funding_programme": "ANR Financement d'Agences de financement de la recherche",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "LYON",
-      "open_date": "2026-10-27",
-      "deadline": "2026-11-09",
-      "deadline_display": "2026-11-09",
-      "start_date": "2026-11-09",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77411",
-      "detail_available": "yes",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15608",
-      "title": "Profils, trajectoires sur liste d'attente et prédiction du risque de décès ou de sortie de liste des candidats à la transplantation hépatique : approches non supervisées, apprentissage automatique et analyses de bénéfice de survie pour l'allocation des greffons (projet européen LEOPARD)",
-      "organisation": "Université Paris-Est Créteil",
-      "host_institution": "IMRB - Institut Mondor de Recherche Biomédicale",
-      "country": "France",
-      "city": "Creteil",
-      "research_field": "Santé publique, épidémiologie clinique et biostatistique (hépatologie, transplantation)",
-      "researcher_profile": "PhD",
-      "funding_programme": "En emploi à titre principal",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "CRETEIL",
-      "open_date": "2026-10-27",
-      "deadline": "2026-11-09",
-      "deadline_display": "2026-11-09",
-      "start_date": "2026-11-01",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77403",
-      "detail_available": "yes",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "474072",
-      "title": "Neuroscience Researcher “Study of the neural mechanisms involved in the processing of sensory information.” M/F",
-      "organisation": "CNRS - National Center for Scientific Research",
-      "host_institution": "Institut Interdisciplinaire de Neurosciences",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, Institut Interdisciplinaire de Neurosciences, BORDEAUX",
-      "research_field": "Neurosciences Biological sciences",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Not funded by a EU programme",
-      "programme_type": "",
-      "open_date": "2026-10-20",
-      "deadline": "2026-11-09T23:59:00+00:00",
-      "deadline_display": "9 Nov 2026 - 23:59 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/474072",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15655",
-      "title": "Déterminants génétiques de la ferroptose et stratégies thérapeutiques en conditions hypoxiques : étude sur des lignées cellulaires d'adénocarcinome canalaire pancréatique",
-      "organisation": "Université Paris-Saclay GS Life Sciences and Health",
-      "host_institution": "Intégrité du Génome et Cancers",
-      "country": "France",
-      "city": "Villejuif",
-      "research_field": "Hypoxia and ferroptosis resistance",
-      "researcher_profile": "PhD",
-      "funding_programme": "Programmes de financements étrangers (hors CSC)",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "Villejuif",
-      "open_date": "2026-11-02",
-      "deadline": "2026-11-10",
-      "deadline_display": "2026-11-10",
-      "start_date": "2026-11-16",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77471",
-      "detail_available": "yes",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15625",
-      "title": "La construction d'astrocytes humains",
-      "organisation": "Collège de France",
-      "host_institution": "Centre Interdisciplinaire de Recherche en Biologie",
-      "country": "France",
-      "city": "Paris",
-      "research_field": "Biologie, médecine et santé",
-      "researcher_profile": "PhD",
-      "funding_programme": "Financement d'un établissement public Français",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "Paris",
-      "open_date": "2026-10-28",
-      "deadline": "2026-11-10",
-      "deadline_display": "2026-11-10",
-      "start_date": "2026-10-01",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77065",
-      "detail_available": "yes",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15543",
-      "title": "Génomique des populations et bases génomiques de l'adaptation chez un Colletotrichum émergent dans le pois protéagineux en France",
-      "organisation": "Institut national d'enseignement supérieur pour l'agriculture, l'alimentation et l'environnement",
-      "host_institution": "Institut de Génétique Environnement et Protection des Plantes",
-      "country": "France",
-      "city": "Le Rheu",
-      "research_field": "Biologie, médecine et santé",
-      "researcher_profile": "PhD",
-      "funding_programme": "Rémunération dédiée à la préparation du doctorat",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "Le Rheu",
-      "open_date": "2026-10-17",
-      "deadline": "2026-11-10",
-      "deadline_display": "2026-11-10",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://amethis.doctorat.org/amethis-client/prd/candidater/3955",
-      "detail_available": "yes",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "471900",
-      "title": "Elastoverre",
-      "organisation": "Université Sorbonne Paris Nord (Paris 13)",
-      "host_institution": "Université Sorbonne Paris Nord",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, Université Sorbonne Paris Nord, Villetaneuse, 93430, 99, avenue Jean-Baptiste Clément",
-      "research_field": "Chemistry > Biochemistry Biological sciences > Biology Biological sciences > Biological engineering Chemistry",
-      "researcher_profile": "Recognised Researcher (R2) Leading Researcher (R4) First Stage Researcher (R1) Established Researcher (R3)",
-      "funding_programme": "Not funded by a EU programme",
-      "programme_type": "",
-      "open_date": "2026-10-10",
-      "deadline": "2026-11-10T00:00:00+00:00",
-      "deadline_display": "10 Nov 2026 - 00:00 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/471900",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "471944",
-      "title": "Chercheur.e écologie chimique des interactions plante-insectes protection agroécologique des cultures",
-      "organisation": "ABG - Association Bernard Gregory",
-      "host_institution": "CIRAD",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, CIRAD, Montpellier",
-      "research_field": "Environmental science > Ecology",
-      "researcher_profile": "Recognised Researcher (R2) Leading Researcher (R4) First Stage Researcher (R1) Established Researcher (R3)",
-      "funding_programme": "Not funded by a EU programme",
-      "programme_type": "",
-      "open_date": "2026-10-10",
-      "deadline": "2026-11-10T22:00:00+00:00",
-      "deadline_display": "10 Nov 2026 - 22:00 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/471944",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "474390",
-      "title": "Doctorant (M/F) Structural caracterisation by cryo EM of self assembled peptides",
-      "organisation": "CNRS - National Center for Scientific Research",
-      "host_institution": "Institut Charles Sadron",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, Institut Charles Sadron, STRASBOURG",
-      "research_field": "Chemistry Physics > Chemical physics Physics > Biophysics",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Not funded by a EU programme",
-      "programme_type": "",
-      "open_date": "2026-10-21",
-      "deadline": "2026-11-10T23:59:00+00:00",
-      "deadline_display": "10 Nov 2026 - 23:59 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/474390",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
     {
       "source": "doctorat.gouv.fr",
       "id": "dg-15584",
@@ -427,7 +28,7 @@
       "url": "https://amethis.doctorat.org/amethis-client/prd/candidater/3495",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -453,7 +54,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/472196",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -480,7 +81,34 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77511",
       "detail_available": "yes",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15718",
+      "title": "Modèles de langage multimodaux pour l'intégration des données cliniques et moléculaires et l'aide à la décision thérapeutique en oncologie de précision",
+      "organisation": "Université Paris-Saclay GS Life Sciences and Health",
+      "host_institution": "Radiothérapie Moléculaire et Innovation Thérapeutique",
+      "country": "France",
+      "city": "Villejuif Cedex",
+      "research_field": "Biologie, médecine et santé",
+      "researcher_profile": "PhD",
+      "funding_programme": "Autre type de financement - Autre type de financement,Ressources propres de l'unité de recherche,",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "Villejuif Cedex",
+      "open_date": "2026-11-05",
+      "deadline": "2026-11-15",
+      "deadline_display": "2026-11-15",
+      "start_date": "2026-11-02",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77467",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -507,7 +135,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77483",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -534,34 +162,7 @@
       "url": "https://amethis.doctorat.org/amethis-client/prd/candidater/3965",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15599",
-      "title": "Approche transdiagnostique et longitudinale des troubles neurodéveloppementaux à partir de données cliniques historiques : phénotypage et prédiction des trajectoires par méthodes d'apprentissage automatique",
-      "organisation": "Université Paris-Saclay GS Santé publique",
-      "host_institution": "Centre de Recherche en épidémiologie et Santé des populations",
-      "country": "France",
-      "city": "Villejuif Cedex",
-      "research_field": "Pédopsychiatrie",
-      "researcher_profile": "PhD",
-      "funding_programme": "Autre type de financement - Autre type de financement,",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "Villejuif cedex",
-      "open_date": "2026-10-23",
-      "deadline": "2026-11-15",
-      "deadline_display": "2026-11-15",
-      "start_date": "2026-12-01",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77378",
-      "detail_available": "yes",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -588,7 +189,34 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77267",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15409",
+      "title": "Évolution de la perception de la pression chez le zooplancton",
+      "organisation": "Sorbonne Université SIS (Sciences, Ingénierie, Santé)",
+      "host_institution": "Laboratoire de biologie du développement de Villefranche-sur-mer",
+      "country": "France",
+      "city": "Villefranche-Sur-Mer",
+      "research_field": "Sensory and cellular Neurobiology",
+      "researcher_profile": "PhD",
+      "funding_programme": "ANR Financement d'Agences de financement de la recherche",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "Villefranche-sur-Mer",
+      "open_date": "2026-10-05",
+      "deadline": "2026-11-15",
+      "deadline_display": "2026-11-15",
+      "start_date": "2027-03-01",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77035",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -615,7 +243,7 @@
       "url": "https://amethis.doctorat.org/amethis-client/prd/candidater/3862",
       "detail_available": "yes",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -642,7 +270,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77081",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -669,7 +297,33 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77080",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "479057",
+      "title": "FeCaMic; DREAM",
+      "organisation": "Université Sorbonne Paris Nord (Paris 13)",
+      "host_institution": "Université Sorbonne Paris Nord",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, Université Sorbonne Paris Nord, Villetaneuse, 93430, 99, avenue Jean-Baptiste Clément",
+      "research_field": "Medical sciences",
+      "researcher_profile": "Recognised Researcher (R2) Leading Researcher (R4) First Stage Researcher (R1) Established Researcher (R3)",
+      "funding_programme": "Not funded by a EU programme",
+      "programme_type": "",
+      "open_date": "2026-11-10",
+      "deadline": "2026-11-15T00:00:00+00:00",
+      "deadline_display": "15 Nov 2026 - 00:00 (UTC)",
+      "start_date": "",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/479057",
+      "detail_available": "",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -695,7 +349,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/472768",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -721,7 +375,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471980",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -747,7 +401,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474021",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -773,7 +427,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474213",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -799,7 +453,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474195",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -825,7 +479,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/473810",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -851,7 +505,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/475223",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -877,7 +531,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/473815",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -903,7 +557,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/473143",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -929,7 +583,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476480",
       "detail_available": "",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -955,39 +609,12 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476482",
       "detail_available": "",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15626",
-      "title": "Toxicité pulmonaire tardive après radiothérapie pour un cancer du sein : des facteurs de risque cliniques et dosimétriques 3D à la stratification du risque dans la cohorte CANTO-RT",
-      "organisation": "Université Paris-Saclay GS Santé publique",
-      "host_institution": "Centre de Recherche en épidémiologie et Santé des populations",
-      "country": "France",
-      "city": "Villejuif Cedex",
-      "research_field": "Biologie, médecine et santé",
-      "researcher_profile": "PhD",
-      "funding_programme": "Autre type de financement - Autre type de financement,",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "Villejuif cedex",
-      "open_date": "2026-10-27",
-      "deadline": "2026-11-20",
-      "deadline_display": "2026-11-20",
-      "start_date": "2026-12-01",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77417",
-      "detail_available": "yes",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
       "id": "dg-15612",
-      "title": "Comprendre et moduler les mécanismes de résilience de la truite arc-en-ciel face aux stress thermiques et hypoxiques.",
+      "title": "« Fish'N Stress» (FISH Nutrition and STress RESistanceS)",
       "organisation": "Université de Pau et des Pays de l'Adour",
       "host_institution": "NUMEA - Nutrition, Métabolisme, Aquaculture",
       "country": "France",
@@ -1009,7 +636,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77266",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1036,7 +663,7 @@
       "url": "https://amethis.doctorat.org/amethis-client/prd/candidater/3787",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -1062,7 +689,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/473944",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -1088,33 +715,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476737",
       "detail_available": "",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "470624",
-      "title": "PhD student (M/F) in cell biology",
-      "organisation": "CNRS - National Center for Scientific Research",
-      "host_institution": "Centre de Recherche en Biologie cellulaire de Montpellier",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, Centre de Recherche en Biologie cellulaire de Montpellier, MONTPELLIER",
-      "research_field": "Biological sciences Biological sciences > Biology",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Not funded by a EU programme",
-      "programme_type": "",
-      "open_date": "2026-10-06",
-      "deadline": "2026-11-21T00:00:00+00:00",
-      "deadline_display": "21 Nov 2026 - 00:00 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/470624",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -1140,34 +741,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476801",
       "detail_available": "",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15665",
-      "title": "Nez électronique portable à base de nanotubes de carbone fonctionnalisés pour la mesure directe du volatolome cutané : conception guidée par les données et validation expérimentale",
-      "organisation": "Université Gustave Eiffel",
-      "host_institution": "IMSE - Laboratoire Instrumentation, Modélisation, Simulation et Expérimentation",
-      "country": "France",
-      "city": "Marne-La-Vallée Cedex 2",
-      "research_field": "Biologie, médecine et santé",
-      "researcher_profile": "PhD",
-      "funding_programme": "En emploi à titre principal",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "MARNE-LA-VALLÉE CEDEX 2",
-      "open_date": "2026-11-02",
-      "deadline": "2026-11-23",
-      "deadline_display": "2026-11-23",
-      "start_date": "2026-10-01",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77166",
-      "detail_available": "yes",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1194,7 +768,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76268",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1221,7 +795,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76686",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1248,7 +822,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=75549",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1275,7 +849,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76766",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1302,7 +876,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76586",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1329,7 +903,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76505",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1356,7 +930,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76600",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1383,7 +957,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76673",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1410,7 +984,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76791",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1437,7 +1011,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76682",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1464,7 +1038,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76286",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1491,7 +1065,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76564",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1518,7 +1092,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76656",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1545,7 +1119,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76292",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1572,7 +1146,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76716",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1599,7 +1173,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76480",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1626,7 +1200,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76728",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1653,7 +1227,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76733",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1680,7 +1254,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76638",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1707,7 +1281,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76775",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1734,7 +1308,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76509",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1761,7 +1335,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76514",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1788,7 +1362,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76711",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1815,7 +1389,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76401",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1842,7 +1416,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76820",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1869,7 +1443,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76827",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1896,7 +1470,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76160",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1923,7 +1497,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76200",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1950,7 +1524,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76312",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -1977,7 +1551,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76579",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2004,7 +1578,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76627",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2031,7 +1605,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76629",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2058,7 +1632,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76654",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2085,7 +1659,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76741",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2112,7 +1686,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76757",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2139,7 +1713,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76552",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2165,7 +1739,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471776",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2191,7 +1765,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471772",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2217,7 +1791,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471742",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2243,7 +1817,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471739",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2269,7 +1843,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471737",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2295,137 +1869,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471228",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "471226",
-      "title": "PhD opportunity - Functional characterization of a microprotein at the crossroads of metabolism, interorgan communication and organismal physiology",
-      "organisation": "CNRS - IPBS and CBI-Toulouse",
-      "host_institution": "CBI (Centre for Integrative Biology)",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, CBI (Centre for Integrative Biology)",
-      "research_field": "Biological sciences > Biology",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe – COFUND",
-      "programme_type": "COFUND",
-      "open_date": "2026-10-07",
-      "deadline": "2026-11-23T10:00:00+00:00",
-      "deadline_display": "23 Nov 2026 - 10:00 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/471226",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "471223",
-      "title": "PhD opportunity - Architecture, Dynamics and Regulation of the Bacterial LPS HoloTranslocon",
-      "organisation": "CNRS - IPBS and CBI-Toulouse",
-      "host_institution": "CBI (Centre for Integrative Biology)",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, CBI (Centre for Integrative Biology)",
-      "research_field": "Biological sciences > Biology",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe – COFUND",
-      "programme_type": "COFUND",
-      "open_date": "2026-10-07",
-      "deadline": "2026-11-23T10:00:00+00:00",
-      "deadline_display": "23 Nov 2026 - 10:00 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/471223",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "471220",
-      "title": "PhD opportunity - A synergistic approach: Coupling mathematical modeling and quantitative image analysis to understand cell migration and cytoskeletal dynamics during olfactory organ formation",
-      "organisation": "CNRS - IPBS and CBI-Toulouse",
-      "host_institution": "CBI (Centre for Integrative Biology)",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, CBI (Centre for Integrative Biology)",
-      "research_field": "Biological sciences > Biology",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe – COFUND",
-      "programme_type": "COFUND",
-      "open_date": "2026-10-07",
-      "deadline": "2026-11-23T10:00:00+00:00",
-      "deadline_display": "23 Nov 2026 - 10:00 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/471220",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "471217",
-      "title": "PhD opportunity - Modulating X chromosome gene dosage and senescence induction",
-      "organisation": "CNRS - IPBS and CBI-Toulouse",
-      "host_institution": "CBI (Centre for Integrative Biology)",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, CBI (Centre for Integrative Biology)",
-      "research_field": "Biological sciences > Biology",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe – COFUND",
-      "programme_type": "COFUND",
-      "open_date": "2026-10-07",
-      "deadline": "2026-11-23T10:00:00+00:00",
-      "deadline_display": "23 Nov 2026 - 10:00 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/471217",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "471213",
-      "title": "PhD opportunity - Electromechanical control of directional cell migration in the intestinal",
-      "organisation": "CNRS - IPBS and CBI-Toulouse",
-      "host_institution": "The CBI (Centre for Integrative Biology)",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, The CBI (Centre for Integrative Biology)",
-      "research_field": "Biological sciences > Biology",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe – COFUND",
-      "programme_type": "COFUND",
-      "open_date": "2026-10-07",
-      "deadline": "2026-11-23T10:00:00+00:00",
-      "deadline_display": "23 Nov 2026 - 10:00 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/471213",
-      "detail_available": "",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2451,7 +1895,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/477000",
       "detail_available": "",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2477,7 +1921,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/477008",
       "detail_available": "",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2503,7 +1947,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474648",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2529,7 +1973,190 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474022",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "477404",
+      "title": "PhD thesis offer (M/F) : Polymer-based periodic mesoporous organosilica nanoparticles for enhanced biological compatibility of implantable materials and encapsulation of nucleic acid-based therapeutics",
+      "organisation": "CNRS - National Center for Scientific Research",
+      "host_institution": "Institut Charles Gerhardt Montpellier",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, Institut Charles Gerhardt Montpellier, MONTPELLIER",
+      "research_field": "Chemistry Physics > Chemical physics Physics > Biophysics",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Not funded by a EU programme",
+      "programme_type": "",
+      "open_date": "2026-11-04",
+      "deadline": "2026-11-24T23:59:00+00:00",
+      "deadline_display": "24 Nov 2026 - 23:59 (UTC)",
+      "start_date": "",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/477404",
+      "detail_available": "",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15747",
+      "title": "Développement et validation d'algorithmes permettant d'identifier les séquelles à long terme chez les survivants d'un cancer de l'enfant à partir du chaînage FCCSS-SNDS : application à l'étude des effets iatrogènes des traitements médicamenteux innovants en oncologie",
+      "organisation": "Université Paris-Saclay GS Santé publique",
+      "host_institution": "Centre de Recherche en épidémiologie et Santé des populations",
+      "country": "France",
+      "city": "Villejuif Cedex",
+      "research_field": "Biologie, médecine et santé",
+      "researcher_profile": "PhD",
+      "funding_programme": "Programme UPSaclay-Taïwan",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "Villejuif cedex",
+      "open_date": "2026-11-06",
+      "deadline": "2026-11-25",
+      "deadline_display": "2026-11-25",
+      "start_date": "2027-10-01",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77444",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "477904",
+      "title": "PhD Position in Neuroscience (M/F)",
+      "organisation": "CNRS - National Center for Scientific Research",
+      "host_institution": "Institut des Neurosciences Cellulaires et Intégratives",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, Institut des Neurosciences Cellulaires et Intégratives, STRASBOURG",
+      "research_field": "Neurosciences Biological sciences",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Not funded by a EU programme",
+      "programme_type": "",
+      "open_date": "2026-11-05",
+      "deadline": "2026-11-25T23:59:00+00:00",
+      "deadline_display": "25 Nov 2026 - 23:59 (UTC)",
+      "start_date": "",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/477904",
+      "detail_available": "",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "477907",
+      "title": "Uncoupling Nitrogen Use Efficiency and response to drought by manipulating the CLCa vacuolar nitrate transporter in Arabidopsis (M/F)",
+      "organisation": "CNRS - National Center for Scientific Research",
+      "host_institution": "Institut de Biologie Intégrative de la Cellule",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, Institut de Biologie Intégrative de la Cellule, GIF SUR YVETTE",
+      "research_field": "Biological sciences Technology > Biotechnology",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Not funded by a EU programme",
+      "programme_type": "",
+      "open_date": "2026-11-05",
+      "deadline": "2026-11-25T23:59:00+00:00",
+      "deadline_display": "25 Nov 2026 - 23:59 (UTC)",
+      "start_date": "",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/477907",
+      "detail_available": "",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "478695",
+      "title": "PhD student (M/F) in paleobotany: Paleozoic wood disparity and its functional implications",
+      "organisation": "CNRS - National Center for Scientific Research",
+      "host_institution": "Botanique et modélisation de l'architecture des plantes et des végétations",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, Botanique et modélisation de l'architecture des plantes et des végétations, MONTPELLIER",
+      "research_field": "Biological sciences Environmental science",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Not funded by a EU programme",
+      "programme_type": "",
+      "open_date": "2026-11-07",
+      "deadline": "2026-11-27T23:59:00+00:00",
+      "deadline_display": "27 Nov 2026 - 23:59 (UTC)",
+      "start_date": "",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/478695",
+      "detail_available": "",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "478697",
+      "title": "Fixed-term Researcher [M/F] on the effect of the mesenchymal phenotype on 3D proliferation",
+      "organisation": "CNRS - National Center for Scientific Research",
+      "host_institution": "Laboratoire d'analyse et d'architecture des systèmes",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, Laboratoire d'analyse et d'architecture des systèmes, TOULOUSE",
+      "research_field": "Biological sciences Biological sciences > Biology",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Not funded by a EU programme",
+      "programme_type": "",
+      "open_date": "2026-11-07",
+      "deadline": "2026-11-27T23:59:00+00:00",
+      "deadline_display": "27 Nov 2026 - 23:59 (UTC)",
+      "start_date": "",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/478697",
+      "detail_available": "",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "478787",
+      "title": "Researcher in Electrophysiology and Computational Modeling (M/F)",
+      "organisation": "CNRS - National Center for Scientific Research",
+      "host_institution": "Institut des Neurosciences Paris-Saclay",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, Institut des Neurosciences Paris-Saclay, SACLAY",
+      "research_field": "Neurosciences Biological sciences",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Not funded by a EU programme",
+      "programme_type": "",
+      "open_date": "2026-11-08",
+      "deadline": "2026-11-28T23:59:00+00:00",
+      "deadline_display": "28 Nov 2026 - 23:59 (UTC)",
+      "start_date": "",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/478787",
+      "detail_available": "",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2555,7 +2182,87 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474336",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "477633",
+      "title": "Doctorant(e) en santé publique",
+      "organisation": "CIC 1432",
+      "host_institution": "CIC 1432",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, CIC 1432",
+      "research_field": "Medical sciences > Health sciences",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Other EU programme",
+      "programme_type": "",
+      "open_date": "2026-11-04",
+      "deadline": "2026-11-29T23:00:00+00:00",
+      "deadline_display": "30 Nov 2026 - 00:00 (Europe/Paris)",
+      "start_date": "",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/477633",
+      "detail_available": "",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15751",
+      "title": "Tendances émergentes de la présentation clinique et du risque cardiovasculaire des patients vivant avec acromégalie : analyse de cohorte de centre expert",
+      "organisation": "Université Paris-Saclay GS Life Sciences and Health",
+      "host_institution": "Physiologie et Physiopathologie Endocriniennes",
+      "country": "France",
+      "city": "Le Kremlin-Bicêtre Cedex",
+      "research_field": "Rare diseases.\r\nPublic health",
+      "researcher_profile": "PhD",
+      "funding_programme": "Programme Eiffel du ministère des affaires étrangères pour doctorants étrangers",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "Le Kremlin-Bicêtre Cedex",
+      "open_date": "2026-11-06",
+      "deadline": "2026-11-30",
+      "deadline_display": "2026-11-30",
+      "start_date": "2026-10-01",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77440",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15715",
+      "title": "Développement et validation d'un outil d'évaluation des expositions environnementales aux PFAS pour les études en santé",
+      "organisation": "Université Claude Bernard Lyon 1",
+      "host_institution": "CRCL - CENTRE DE RECHERCHE EN CANCÉROLOGIE DE LYON",
+      "country": "France",
+      "city": "Lyon",
+      "research_field": "Santé environnementale\r\nÉpidémiologie environnementale\r\nÉvaluation des expositions\r\nSciences des données environnementales\r\nGéomatique et systèmes d'information géographique (SIG)\r\nModélisation spatiale des contaminants\r\nExposome",
+      "researcher_profile": "PhD",
+      "funding_programme": "ANR Financement d'Agences de financement de la recherche",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "LYON",
+      "open_date": "2026-11-05",
+      "deadline": "2026-11-30",
+      "deadline_display": "2026-11-30",
+      "start_date": "2026-12-01",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77506",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2582,7 +2289,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76551",
       "detail_available": "yes",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2609,7 +2316,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77447",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2636,7 +2343,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77287",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2663,7 +2370,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77309",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2690,7 +2397,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77297",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2717,7 +2424,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77148",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2744,7 +2451,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77216",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2771,34 +2478,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77226",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-15451",
-      "title": "Modélisation moléculaire des interactions de l'alpha-synucléine à l'interface gouttelettes lipidiques–mitochondries dans la maladie de Parkinson",
-      "organisation": "ENS de Lyon",
-      "host_institution": "LBMC: Laboratoire de biologie et de modélisation de la cellule",
-      "country": "France",
-      "city": "Lyon Cedex 07",
-      "research_field": "Biophysique computationnelle",
-      "researcher_profile": "PhD",
-      "funding_programme": "Programmes gouvernementaux hors France et Union Européenne",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "Lyon cedex 07",
-      "open_date": "2026-10-07",
-      "deadline": "2026-11-30",
-      "deadline_display": "2026-11-30",
-      "start_date": "2026-10-12",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77152",
-      "detail_available": "yes",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2825,7 +2505,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77112",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2852,7 +2532,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77127",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2879,34 +2559,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77072",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "doctorat.gouv.fr",
-      "id": "dg-14920",
-      "title": "développement d'une échelle de charge symptomatique mobilisable en recherche clinique",
-      "organisation": "Université Claude Bernard Lyon 1",
-      "host_institution": "RESHAPE - RECHERCHE SUR LA PERFORMANCE DES SOINS",
-      "country": "France",
-      "city": "Lyon Cedex 08",
-      "research_field": "méthodologie de la recherche clinique",
-      "researcher_profile": "PhD",
-      "funding_programme": "En emploi à titre principal",
-      "programme_type": "doctorat.gouv.fr",
-      "number_of_offers": "",
-      "locations": "Lyon cedex 08",
-      "open_date": "2026-09-04",
-      "deadline": "2026-11-30",
-      "deadline_display": "2026-11-30",
-      "start_date": "2026-11-01",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76492",
-      "detail_available": "yes",
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2933,7 +2586,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76305",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -2960,7 +2613,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=74051",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -2986,7 +2639,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476922",
       "detail_available": "",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3012,7 +2665,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476170",
       "detail_available": "",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3038,7 +2691,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/472396",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3064,7 +2717,60 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474573",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "479137",
+      "title": "Synthetic Cells: Microfluidics, Cell-Free Systems, and Metabolism (M/F)",
+      "organisation": "CNRS - National Center for Scientific Research",
+      "host_institution": "Centre de Recherche Paul Pascal",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, Centre de Recherche Paul Pascal, PESSAC",
+      "research_field": "Chemistry Physics > Chemical physics Physics > Biophysics",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Not funded by a EU programme",
+      "programme_type": "",
+      "open_date": "2026-11-10",
+      "deadline": "2026-11-30T23:59:00+00:00",
+      "deadline_display": "30 Nov 2026 - 23:59 (UTC)",
+      "start_date": "",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/479137",
+      "detail_available": "",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15698",
+      "title": "Étude des interactions entre obésité, inflammation et santé musculaire",
+      "organisation": "Université Claude Bernard Lyon 1",
+      "host_institution": "CARMEN - LABORATOIRE DE RECHERCHE EN CARDIOVASCULAIRE, MÉTABOLISME, DIABÉTOLOGIE ET NUTRITION",
+      "country": "France",
+      "city": "Pierre Benite",
+      "research_field": "Biologie, médecine et santé",
+      "researcher_profile": "PhD",
+      "funding_programme": "Programmes de l'Union Européenne de financement de la recherche (ERC, ERASMUS)",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "PIERRE BENITE",
+      "open_date": "2026-11-04",
+      "deadline": "2026-12-01",
+      "deadline_display": "2026-12-01",
+      "start_date": "2026-10-01",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77530",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3091,7 +2797,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77175",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3117,7 +2823,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474063",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3143,7 +2849,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476994",
       "detail_available": "",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3170,7 +2876,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77473",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3196,33 +2902,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476141",
       "detail_available": "",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "469324",
-      "title": "PhD position on the mechanisms, dynamics, and impact of neuromodulation in the olfactory cortex (M/F)",
-      "organisation": "CNRS - National Center for Scientific Research",
-      "host_institution": "Institut des Neurosciences Cellulaires et Intégratives",
-      "country": "France",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, France, Institut des Neurosciences Cellulaires et Intégratives, STRASBOURG",
-      "research_field": "Neurosciences Biological sciences",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Not funded by a EU programme",
-      "programme_type": "",
-      "open_date": "2026-09-30",
-      "deadline": "2026-12-16T00:00:00+00:00",
-      "deadline_display": "16 Dec 2026 - 00:00 (UTC)",
-      "start_date": "",
-      "employment_type": "",
-      "hours_per_week": "",
-      "education_level": "",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/469324",
-      "detail_available": "",
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3248,7 +2928,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476933",
       "detail_available": "",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3274,7 +2954,34 @@
       "url": "https://euraxess.ec.europa.eu/jobs/473636",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15739",
+      "title": "Traçage de lignée et approches multi-omiques en cellule unique pour étudier le développement des gliomes de l'adulte",
+      "organisation": "Sorbonne Université SIS (Sciences, Ingénierie, Santé)",
+      "host_institution": "Physique des cellules et cancer",
+      "country": "France",
+      "city": "Paris Cedex 5",
+      "research_field": "Biologie, médecine et santé",
+      "researcher_profile": "PhD",
+      "funding_programme": "Financement d'un établissement public Français",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "Paris Cedex 5",
+      "open_date": "2026-11-06",
+      "deadline": "2026-12-31",
+      "deadline_display": "2026-12-31",
+      "start_date": "2026-10-01",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77176",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3301,7 +3008,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=75105",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3328,7 +3035,7 @@
       "url": "https://amethis.doctorat.org/amethis-client/prd/candidater/3798",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3355,7 +3062,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=75163",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3382,7 +3089,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=75178",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3409,7 +3116,34 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=74561",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15694",
+      "title": "Les protéines NEET : de nouvelles cibles anticancéreuses pour le cancer du sein — un projet à l'interface chimie, biologie cellulaire et médecine personnalisée",
+      "organisation": "Université Paris-Saclay GS Life Sciences and Health",
+      "host_institution": "Institut de Chimie des Substances Naturelles",
+      "country": "France",
+      "city": "Gif-Sur-Yvette",
+      "research_field": "Biologie moléculaire et cellulaire, chimie, oncologie",
+      "researcher_profile": "PhD",
+      "funding_programme": "Programme pour normalien (hors ENS Paris-Saclay) et polytechnicien",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "Gif-sur-Yvette",
+      "open_date": "2026-11-04",
+      "deadline": "2027-01-31",
+      "deadline_display": "2027-01-31",
+      "start_date": "2027-10-01",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77500",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3436,7 +3170,34 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77397",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15699",
+      "title": "Les protéines NEET : de nouvelles cibles anticancéreuses pour le cancer du sein — un projet à l'interface chimie, biologie cellulaire et médecine personnalisée",
+      "organisation": "Université Paris-Saclay GS Life Sciences and Health",
+      "host_institution": "Institut de Chimie des Substances Naturelles",
+      "country": "France",
+      "city": "Gif-Sur-Yvette",
+      "research_field": "Biologie moléculaire et cellulaire",
+      "researcher_profile": "PhD",
+      "funding_programme": "Programme pour normalien ENS Paris-Saclay",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "Gif-sur-Yvette",
+      "open_date": "2026-11-04",
+      "deadline": "2027-02-01",
+      "deadline_display": "2027-02-01",
+      "start_date": "2027-10-01",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77507",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3463,7 +3224,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=76691",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3489,7 +3250,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476248",
       "detail_available": "",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3515,7 +3276,34 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476187",
       "detail_available": "",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15727",
+      "title": "Le paysage protéique/ARN de la bactérie fixatrice d'azote Sinorhizobium meliloti chez les plantes Medicago",
+      "organisation": "Université Paris-Saclay GS Biosphera - Biologie, Société, Ecologie & Environnement, Ressources, Agriculture & Alimentation",
+      "host_institution": "I2BC - Institut de Biologie Intégrative de la Cellule",
+      "country": "France",
+      "city": "Gif-Sur-Yvette",
+      "research_field": "This thesis is a fundamental research project, which is driven by the curiosity to understand how the rhizobium-legume symbiosis functions in general and specifically here, to understand how the bacterial differentiation process is regulated by the plants. The project has nevertheless implications for important societal challenges in agronomy and health. Symbiotic nitrogen fixation by legumes has a tremendous ecological impact because it is the major natural nitrogen input in the biosphere. Moreover, symbiotic nitrogen fixation in crop plants represents a potential solution for the reduction of the use of synthetic nitrogen fertilizers in agriculture. The symbiotic interaction enables legume plants to grow in the absence of nitrogen fertilizers, as the symbiotic bacteria provide them with ammonium reduced from atmospheric nitrogen. The approach here proposed in order to understand the behavior of the bacterial symbiont genome and its modification is novel and innovative as these biological aspects has never been investigated before in detail and in a systematic way. Exploring the role of the genome modifications involved in bacteroid differentiation could lead to the improvement of nitrogen-fixing capacities of the microsymbiont. Moreover, bacteroid differentiation is not occurring in all legumes and especially in major crops (e.g. bean, soybean). Thus, the project may also provide the basic knowledge in order to develop new strategies to engineer bacteroid differentiation in such hosts.",
+      "researcher_profile": "PhD",
+      "funding_programme": "Programme pour normalien ENS Paris-Saclay",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "Gif-sur-Yvette",
+      "open_date": "2026-11-06",
+      "deadline": "2027-03-09",
+      "deadline_display": "2027-03-09",
+      "start_date": "2027-10-01",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77452",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3542,7 +3330,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77458",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3569,7 +3357,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77410",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3588,7 +3376,7 @@
       "open_date": "2026-10-29",
       "deadline": "2027-04-29",
       "deadline_display": "2027-04-29",
-      "start_date": "2026-10-01",
+      "start_date": "2027-10-01",
       "employment_type": "",
       "hours_per_week": "",
       "education_level": "",
@@ -3596,7 +3384,34 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77419",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
+    },
+    {
+      "source": "doctorat.gouv.fr",
+      "id": "dg-15724",
+      "title": "DES NUCLÉOÏDES AUX GRANULES D'ARN : ORGANISATION STRUCTURALE ET FONCTIONNELLE DE L'EXPRESSION DES GÈNES CHLOROPLASTIQUES CHEZ LE MAÏS ET ARABIDOPSIS",
+      "organisation": "Université Paris-Saclay GS Biosphera - Biologie, Société, Ecologie & Environnement, Ressources, Agriculture & Alimentation",
+      "host_institution": "IPS2 - Institut de Sciences des Plantes de Paris-Saclay",
+      "country": "France",
+      "city": "Orsay",
+      "research_field": "Biologie végétale , régulation de l'expression génétique , microscopie électronique-Cryo",
+      "researcher_profile": "PhD",
+      "funding_programme": "Programme pour normalien ENS Paris-Saclay",
+      "programme_type": "doctorat.gouv.fr",
+      "number_of_offers": "",
+      "locations": "Orsay",
+      "open_date": "2026-11-06",
+      "deadline": "2027-05-01",
+      "deadline_display": "2027-05-01",
+      "start_date": "2027-10-01",
+      "employment_type": "",
+      "hours_per_week": "",
+      "education_level": "",
+      "grant_agreement_number": "",
+      "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77569",
+      "detail_available": "yes",
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-10"
     },
     {
       "source": "EURAXESS",
@@ -3622,7 +3437,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474248",
       "detail_available": "",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3649,7 +3464,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=77330",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     },
     {
       "source": "doctorat.gouv.fr",
@@ -3676,7 +3491,7 @@
       "url": "https://www.adum.fr/as/ed/voirproposition.pl?site=adumR&matricule_prop=68383",
       "detail_available": "yes",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-04"
+      "last_seen": "2026-11-10"
     }
   ]
 }
