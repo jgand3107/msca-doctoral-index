@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-11-10T13:16:02+00:00",
+  "generated_at": "2026-11-30T17:39:38+00:00",
   "note": "status is estimated from expected windows, not a live confirmation",
   "schemes": [
-    {
-      "scheme": "MSCA Doctoral Networks (funding call)",
-      "organisation": "European Commission",
-      "field": "All / interdisciplinary",
-      "countries": "EU-wide",
-      "frequency": "Once a year",
-      "typical_opens": "May",
-      "typical_deadline": "Late November",
-      "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/calls",
-      "notes": "Funds the networks; individual PhD vacancies are advertised afterwards (tracked in the main report).",
-      "status": "open",
-      "status_label": "Likely open now — deadline ~Nov 15"
-    },
     {
       "scheme": "la Caixa INPhINIT Incoming",
       "organisation": "\"la Caixa\" Foundation",
@@ -34,25 +21,12 @@
       "field": "Life sciences / biomedicine",
       "countries": "ES",
       "frequency": "Once a year",
-      "typical_opens": "September",
-      "typical_deadline": "Late January",
-      "url": "https://www.irbbarcelona.org/en/education/phd-programme",
-      "notes": "Annual cohort call on IRB's own portal (not EURAXESS); intake starts the following autumn.",
+      "typical_opens": "November",
+      "typical_deadline": "Early January",
+      "url": "https://www.irbbarcelona.org/en/careers/phd-predoctoral-programme-biomedicine",
+      "notes": "Annual cohort call on IRB's own portal (not EURAXESS). 2027 call: opened 9 Nov 2026, deadline 7 Jan 2027, start 1 Sep 2027.",
       "status": "open",
       "status_label": "Likely open now — deadline ~Jan 15"
-    },
-    {
-      "scheme": "FPI predoctoral contracts",
-      "organisation": "Agencia Estatal de Investigacion (Spain)",
-      "field": "All",
-      "countries": "ES",
-      "frequency": "Once a year",
-      "typical_opens": "October",
-      "typical_deadline": "October-November",
-      "url": "https://www.aei.gob.es",
-      "notes": "Tied to funded research projects.",
-      "status": "open",
-      "status_label": "Likely open now — deadline ~Nov 15"
     },
     {
       "scheme": "UKRI DTP studentships (BBSRC / MRC)",
@@ -78,7 +52,7 @@
       "url": "https://wellcome.org/grant-funding",
       "notes": "4-year structured PhD programmes.",
       "status": "open",
-      "status_label": "Likely open now — deadline ~Nov 15"
+      "status_label": "Likely open now — deadline ~Jan 15"
     },
     {
       "scheme": "Institut Pasteur PPU International PhD",
@@ -107,6 +81,19 @@
       "status_label": "Rolling — several deadlines per year (usually open)"
     },
     {
+      "scheme": "MSCA Doctoral Networks (funding call)",
+      "organisation": "European Commission",
+      "field": "All / interdisciplinary",
+      "countries": "EU-wide",
+      "frequency": "Once a year",
+      "typical_opens": "May",
+      "typical_deadline": "Late November",
+      "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/calls",
+      "notes": "Funds the networks; individual PhD vacancies are advertised afterwards (tracked in the main report).",
+      "status": "upcoming",
+      "status_label": "Opens ~May (deadline ~Nov)"
+    },
+    {
       "scheme": "EMBL International PhD Programme",
       "organisation": "EMBL",
       "field": "Life sciences",
@@ -131,6 +118,19 @@
       "notes": "For researchers already in Spain/Portugal.",
       "status": "upcoming",
       "status_label": "Opens ~Jan (deadline ~Apr)"
+    },
+    {
+      "scheme": "FPI predoctoral contracts",
+      "organisation": "Agencia Estatal de Investigacion (Spain)",
+      "field": "All",
+      "countries": "ES",
+      "frequency": "Once a year",
+      "typical_opens": "October",
+      "typical_deadline": "October-November",
+      "url": "https://www.aei.gob.es",
+      "notes": "Tied to funded research projects.",
+      "status": "upcoming",
+      "status_label": "Opens ~Oct (deadline ~Oct)"
     },
     {
       "scheme": "National PhD call (concorso di dottorato)",
