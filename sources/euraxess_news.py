@@ -100,12 +100,34 @@ def _search(session, keys: str, max_pages: int, verbose: bool) -> dict:
     return out
 
 
+def _get_ok(session, url):
+    """GET that retries on throttling (429) and 5xx, honouring Retry-After.
+    Returns a 200 response, or None if it could not be read (so the caller can
+    tell 'throttled/failed' apart from 'article has no deadline')."""
+    for attempt in range(1, config.MAX_RETRIES + 2):
+        try:
+            r = session.get(url, timeout=config.REQUEST_TIMEOUT)
+        except Exception:
+            time.sleep(min(2 ** attempt, 10))
+            continue
+        if r.status_code == 200:
+            return r
+        if r.status_code in (429, 503):
+            ra = r.headers.get("Retry-After")
+            wait = int(ra) if (ra or "").isdigit() else min(5 * attempt, 30)
+            time.sleep(min(wait, 30))
+            continue
+        return None          # 4xx/other: a real miss, no point retrying
+    return None
+
+
 def _enrich(session, card: dict, countries) -> dict:
-    """Fetch the article; add deadline, host countries, apply URL, life-sci flag."""
-    try:
-        r = session.get(card["url"], timeout=config.REQUEST_TIMEOUT)
-    except Exception:
-        return {}
+    """Fetch the article; add deadline, host countries, apply URL, life-sci flag.
+    Returns {'error': True} if the page could not be read (throttled/failed),
+    which is NOT the same as an article with no deadline."""
+    r = _get_ok(session, card["url"])
+    if r is None:
+        return {"error": True}
     soup = BeautifulSoup(r.content, "html.parser")
     body = soup.get_text("\n", strip=True)
 
@@ -138,7 +160,7 @@ def _enrich(session, card: dict, countries) -> dict:
 
 
 def scrape(verbose: bool = True, months_back: int = 4, countries=None,
-           max_pages: int = 6):
+           max_pages: int = 6, max_articles: int = 45):
     """
     Open, life-science MSCA Doctoral Network PhD calls with a host node in
     `countries`. Returns records (common schema), or None if the search itself
@@ -160,20 +182,33 @@ def scrape(verbose: bool = True, months_back: int = 4, countries=None,
     if verbose:
         print(f"  EURAXESS news: {len(cards)} unique DN announcements")
 
-    records, seen_apply = [], set()
+    # Enrich newest-first and cap the number of article fetches, to stay polite
+    # and avoid the throttling that silently dropped calls before.
+    candidates = []
     for card in cards.values():
         title = card["title"]
         if "doctoral network" not in title.lower():
             continue
         if not re.search(r"phd|doctoral candidate|positions", title, re.I):
             continue
-        # Skip stale announcements before fetching the article.
         upd = _parse_date(card["updated"])
-        if upd and upd < cutoff:
+        if upd and upd < cutoff:                 # skip stale announcements
             continue
+        card["_upd"] = upd or datetime.date.min
+        candidates.append(card)
+    candidates.sort(key=lambda c: c["_upd"], reverse=True)
+    candidates = candidates[:max_articles]
+
+    records, seen_apply = [], set()
+    attempted = errors = 0
+    for card in candidates:
+        title = card["title"]
+        upd = card["_upd"] if card["_upd"] != datetime.date.min else None
+        attempted += 1
         e = _enrich(session, card, countries)
         time.sleep(config.REQUEST_DELAY_SECONDS)
-        if not e:
+        if e.get("error"):                       # throttled/failed fetch, not a real miss
+            errors += 1
             continue
         if config.LIFE_SCIENCES_ONLY and not e["life"]:
             continue
@@ -209,9 +244,18 @@ def scrape(verbose: bool = True, months_back: int = 4, countries=None,
             "detail_available": "yes",
         })
 
+    # If the feed throttled a large share of article reads, the result is
+    # incomplete — keep last-good rather than writing a shrunken list.
+    if attempted >= 5 and errors > 0.3 * attempted:
+        if verbose:
+            print(f"  MSCA Networks: {errors}/{attempted} article reads throttled/failed "
+                  f"— degraded, keeping last-good")
+        return None
+
     records.sort(key=lambda r: r["deadline"])
     if verbose:
-        print(f"  MSCA Networks: {len(records)} open life-science DN call(s)")
+        print(f"  MSCA Networks: {len(records)} open life-science DN call(s) "
+              f"({attempted} articles read, {errors} failed)")
         for r in records:
             print(f"     [{r['deadline']}] {r['organisation']}: {r['title'][:60]}")
     return records
