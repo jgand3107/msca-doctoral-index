@@ -120,4 +120,13 @@ SPAIN_JSON_FILE = "spain_phd.json"
 RADAR_ENABLED = True
 RADAR_CSV_FILE = "cancer_centres_radar.csv"
 RADAR_JSON_FILE = "cancer_centres_radar.json"
+# MSCA Doctoral Networks: individual DN PhD vacancies are advertised as
+# EURAXESS *news* (not jobs) and recruited on the consortium's own site, so the
+# jobs scraper misses them. This tab scrapes EURAXESS news for open DN calls
+# (life-science, still accepting, with a host node in NEWS_COUNTRIES).
+NEWS_ENABLED = True
+NEWS_CSV_FILE = "msca_networks.csv"
+NEWS_JSON_FILE = "msca_networks.json"
+NEWS_COUNTRIES = ["France", "Spain", "Italy", "United Kingdom"]
+NEWS_MONTHS_BACK = 4                 # ignore announcements older than this
 META_FILE = "last_run.json"

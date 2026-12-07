@@ -88,6 +88,7 @@ th:hover{color:var(--ink)}td a{color:var(--accent);text-decoration:none}td a:hov
 .st-check{background:var(--chip);color:var(--muted)}
 .s-LinkedIn{background:color-mix(in srgb,var(--linkedin) 18%,transparent);color:var(--linkedin)}
 .s-Doctorat{background:color-mix(in srgb,var(--doctorat) 20%,transparent);color:var(--doctorat)}
+.s-MSCA{background:color-mix(in srgb,var(--cofund) 18%,transparent);color:var(--cofund)}
 .days{font-variant-numeric:tabular-nums;white-space:nowrap}.days.urgent{color:var(--soon);font-weight:700}
 .muted{color:var(--muted)}.count{color:var(--muted);font-size:13px;margin-bottom:8px}
 footer{color:var(--muted);font-size:12px;margin-top:24px;text-align:center}
@@ -141,7 +142,7 @@ def render(positions, title, subtitle, gen, deadlines=None, repo_url=""):
             "country": p.get("country", ""), "open": p.get("open_date", ""),
             "deadline": (p.get("deadline") or "")[:10],
             "deadline_disp": p.get("deadline_display") or (p.get("deadline") or "")[:10],
-            "days": dl,
+            "days": dl, "apply": p.get("apply_url", ""),
         })
 
     cards = [(n, "open positions"), (len(sources), "sources"),
@@ -180,7 +181,7 @@ def render(positions, title, subtitle, gen, deadlines=None, repo_url=""):
 <footer>Auto-updated weekly · <a href="{esc(repo_url)}">{esc(repo_url)}</a></footer>
 </div><script>
 const DATA={json.dumps(rows, ensure_ascii=False)};
-const SC={json.dumps({'EURAXESS':'s-EURAXESS','VHIO':'s-VHIO','la Caixa':'s-laCaixa','AcademicTransfer (NL)':'s-AT','Industry (EURAXESS)':'s-Industry','LinkedIn':'s-LinkedIn','doctorat.gouv.fr':'s-Doctorat'})};
+const SC={json.dumps({'EURAXESS':'s-EURAXESS','VHIO':'s-VHIO','la Caixa':'s-laCaixa','AcademicTransfer (NL)':'s-AT','Industry (EURAXESS)':'s-Industry','LinkedIn':'s-LinkedIn','doctorat.gouv.fr':'s-Doctorat','MSCA Network':'s-MSCA'})};
 const tb=document.getElementById('tb'),q=document.getElementById('q'),src=document.getElementById('src'),cnt=document.getElementById('count');
 let sortK='deadline',dir=1;
 function esc(s){{const d=document.createElement('div');d.textContent=s==null?'':s;return d.innerHTML;}}
@@ -193,7 +194,7 @@ cnt.textContent=rows.length+' shown';
 tb.innerHTML=rows.map(r=>{{const u=(r.days!=null&&r.days<=14&&r.days>=0)?' urgent':'';
 const dl=r.days==null?'—':(r.days<0?'closed':r.days+'d');const cls=SC[r.source]||'';
 return `<tr><td><a href="${{r.url}}" target="_blank" rel="noopener">${{esc(r.title)}}</a>
-<div class="muted">${{esc(r.org)}} · ${{esc(r.field)}}</div></td>
+<div class="muted">${{esc(r.org)}} · ${{esc(r.field)}}${{r.apply?' · <a href="'+r.apply+'" target="_blank" rel="noopener">Apply ↗</a>':''}}</div></td>
 <td><span class="pill ${{cls}}">${{esc(r.source)}}</span></td><td>${{esc(r.country)}}</td>
 <td class="muted">${{esc(r.open)}}</td><td>${{esc(r.deadline_disp)}}</td>
 <td class="days${{u}}">${{dl}}</td></tr>`;}}).join('');}}
@@ -214,7 +215,7 @@ def _rows_for(positions, today):
             "country": p.get("country", ""), "open": p.get("open_date", ""),
             "deadline": (p.get("deadline") or "")[:10],
             "deadline_disp": p.get("deadline_display") or (p.get("deadline") or "")[:10],
-            "days": _days_left(p.get("deadline"), today),
+            "days": _days_left(p.get("deadline"), today), "apply": p.get("apply_url", ""),
         })
     return out
 
@@ -279,7 +280,7 @@ def render_combined(sections, deadlines, gen, repo):
 <footer>Auto-updated weekly · <a href="{esc(repo)}">{esc(repo)}</a></footer>
 </div><script>
 const PANELS={json.dumps(data, ensure_ascii=False)};
-const SC={json.dumps({'EURAXESS':'s-EURAXESS','VHIO':'s-VHIO','la Caixa':'s-laCaixa','AcademicTransfer (NL)':'s-AT','Industry (EURAXESS)':'s-Industry','LinkedIn':'s-LinkedIn','doctorat.gouv.fr':'s-Doctorat'})};
+const SC={json.dumps({'EURAXESS':'s-EURAXESS','VHIO':'s-VHIO','la Caixa':'s-laCaixa','AcademicTransfer (NL)':'s-AT','Industry (EURAXESS)':'s-Industry','LinkedIn':'s-LinkedIn','doctorat.gouv.fr':'s-Doctorat','MSCA Network':'s-MSCA'})};
 const state={{}};
 function esc(s){{const d=document.createElement('div');d.textContent=s==null?'':s;return d.innerHTML;}}
 function renderPanel(pid){{const q=document.getElementById('q-'+pid),src=document.getElementById('src-'+pid),
@@ -294,7 +295,7 @@ cnt.textContent=rows.length+' shown';
 tb.innerHTML=rows.map(r=>{{const u=(r.days!=null&&r.days<=14&&r.days>=0)?' urgent':'';
 const dl=r.days==null?'—':(r.days<0?'closed':r.days+'d');const cls=SC[r.source]||'';
 return `<tr><td><a href="${{r.url}}" target="_blank" rel="noopener">${{esc(r.title)}}</a>
-<div class="muted">${{esc(r.org)}} · ${{esc(r.field)}}</div></td>
+<div class="muted">${{esc(r.org)}} · ${{esc(r.field)}}${{r.apply?' · <a href="'+r.apply+'" target="_blank" rel="noopener">Apply ↗</a>':''}}</div></td>
 <td><span class="pill ${{cls}}">${{esc(r.source)}}</span></td><td>${{esc(r.country)}}</td>
 <td class="muted">${{esc(r.open)}}</td><td>${{esc(r.deadline_disp)}}</td>
 <td class="days${{u}}">${{dl}}</td></tr>`;}}).join('');}}
@@ -320,6 +321,7 @@ def main():
     tsp = load_positions("spain_phd.json")
     t3 = load_positions("industry_phd.json")
     tcr = load_positions("cancer_centres_radar.json")
+    tnw = load_positions("msca_networks.json")
 
     # Combined: all tabs in one tabbed document.
     combined = render_combined([
@@ -328,10 +330,11 @@ def main():
         ("sp", "Spain", "Everything Spain · life-science PhD (EURAXESS + VHIO + la Caixa)", tsp),
         ("in", "Industry", "Industry PhD in France & Spain (Large Enterprise / SME)", t3),
         ("cr", "Cancer centres", "Every PhD from the top cancer institutes (Spain & France)", tcr),
+        ("nw", "MSCA Networks", "Open MSCA Doctoral Network PhD calls (life-science, still accepting) · apply on the consortium site", tnw),
     ], deadlines_mod.load(), gen, repo)
     open(os.path.join(HERE, "scholarships_report.html"), "w", encoding="utf-8").write(combined)
     print("wrote scholarships_report.html",
-          len(t1) + len(tfr) + len(tsp) + len(t3) + len(tcr), "positions (all tabs)")
+          len(t1) + len(tfr) + len(tsp) + len(t3) + len(tcr) + len(tnw), "positions (all tabs)")
 
     # Standalone single-tab reports (handy for sharing one view).
     for data, fname, title, sub in [
@@ -341,6 +344,8 @@ def main():
         (t3, "industry_report.html", "Industry PhD — FR/ES", "Company PhDs"),
         (tcr, "cancer_radar_report.html", "Cancer-Centre PhD Radar — Spain & France",
          "Every PhD from the top cancer institutes"),
+        (tnw, "msca_networks_report.html", "MSCA Doctoral Networks — Open PhD Calls",
+         "Open MSCA Doctoral Network PhD calls (life-science, still accepting)"),
     ]:
         html = render(data, title, sub, gen,
                       deadlines=(deadlines_mod.load() if data is t1 else None), repo_url=repo)

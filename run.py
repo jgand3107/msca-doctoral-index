@@ -27,7 +27,7 @@ import os
 import sys
 
 import config
-from sources import euraxess, vhio, deadlines, france, spain, cancer_radar
+from sources import euraxess, vhio, deadlines, france, spain, cancer_radar, euraxess_news
 
 # Column order for the CSVs (source first).
 COLUMNS = [
@@ -247,6 +247,24 @@ def build_radar(args, run_ts) -> bool:
     return True
 
 
+def build_networks(args, run_ts) -> bool:
+    if not getattr(config, "NEWS_ENABLED", False):
+        return True
+    print("== MSCA Doctoral Networks (EURAXESS news) ==")
+    try:
+        records = euraxess_news.scrape(
+            verbose=True, months_back=getattr(config, "NEWS_MONTHS_BACK", 4))
+    except Exception as exc:  # never sink the run on a news-feed hiccup
+        print(f"  MSCA Networks error (skipped): {exc}", file=sys.stderr)
+        records = None
+    if records is None:
+        print("  ABORTING MSCA Networks: degraded; data untouched.", file=sys.stderr)
+        return False
+    finalize_and_write(records, os.path.join(args.output_dir, config.NEWS_CSV_FILE),
+                       os.path.join(args.output_dir, config.NEWS_JSON_FILE), run_ts, "msca-networks")
+    return True
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Build the geographic doctoral-scholarship tabs.")
     ap.add_argument("--no-details", action="store_true", help="skip EURAXESS detail enrichment")
@@ -256,16 +274,17 @@ def main() -> None:
     ap.add_argument("--spain-only", action="store_true")
     ap.add_argument("--industry-only", action="store_true")
     ap.add_argument("--radar-only", action="store_true")
+    ap.add_argument("--networks-only", action="store_true")
     ap.add_argument("--output-dir", default=config.OUTPUT_DIR)
     args = ap.parse_args()
     os.makedirs(args.output_dir, exist_ok=True)
 
     only = (args.msca_only or args.france_only or args.spain_only
-            or args.industry_only or args.radar_only)
+            or args.industry_only or args.radar_only or args.networks_only)
     run_ts = euraxess.now_iso()
     print(f"[{run_ts}] geographic scholarship build starting")
 
-    ok1 = okfr = oksp = okind = okr = True
+    ok1 = okfr = oksp = okind = okr = oknet = True
     if args.msca_only or not only:
         ok1 = build_msca(args, run_ts)
     if args.france_only or not only:
@@ -276,6 +295,8 @@ def main() -> None:
         okind = build_industry(args, run_ts)
     if args.radar_only or not only:
         okr = build_radar(args, run_ts)
+    if args.networks_only or not only:
+        oknet = build_networks(args, run_ts)
 
     # Recurring-scheme calendar with an estimated open/upcoming status for today.
     dl = deadlines.load(verbose=True)
@@ -288,6 +309,7 @@ def main() -> None:
     with open(os.path.join(args.output_dir, config.META_FILE), "w", encoding="utf-8") as fh:
         json.dump({"generated_at": run_ts, "msca_ok": ok1, "france_ok": okfr,
                    "spain_ok": oksp, "industry_ok": okind, "radar_ok": okr,
+                   "networks_ok": oknet,
                    "deadlines_open_now": sum(1 for r in dl if r["status"] == "open")},
                   fh, indent=2)
 
@@ -295,7 +317,8 @@ def main() -> None:
     # untouched), so the runners can commit whatever changed. Exit non-zero
     # only when the primary tab failed, as an alert signal.
     primary_ok = (okfr if args.france_only else oksp if args.spain_only
-                  else okind if args.industry_only else okr if args.radar_only else ok1)
+                  else okind if args.industry_only else okr if args.radar_only
+                  else oknet if args.networks_only else ok1)
     if not primary_ok:
         sys.exit(1)
 
