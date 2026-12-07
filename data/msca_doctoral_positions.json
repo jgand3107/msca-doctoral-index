@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T17:39:38+00:00",
+  "generated_at": "2026-12-07T13:34:24+00:00",
   "tier": "tab1-msca",
-  "count": 24,
+  "count": 32,
   "positions": [
     {
       "source": "EURAXESS",
@@ -27,7 +27,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471545",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -53,7 +53,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/471538",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -79,7 +79,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/472771",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -105,7 +105,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/472760",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -131,7 +131,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/479356",
       "detail_available": "yes",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -157,7 +157,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480985",
       "detail_available": "yes",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -183,7 +183,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/473066",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -209,7 +209,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/419721",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -235,7 +235,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/468049",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -261,7 +261,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/470134",
       "detail_available": "yes",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -287,7 +287,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/481632",
       "detail_available": "yes",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -313,7 +313,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/481927",
       "detail_available": "yes",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -339,7 +339,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480694",
       "detail_available": "yes",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -365,7 +365,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480605",
       "detail_available": "yes",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -391,7 +391,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/483703",
       "detail_available": "yes",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -417,7 +417,33 @@
       "url": "https://euraxess.ec.europa.eu/jobs/483659",
       "detail_available": "yes",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "485021",
+      "title": "13 PhD positions in an MSCA Doctoral Network – NEUROMAGIC",
+      "organisation": "University of Rome \"Tor Vergata\"",
+      "host_institution": "University of Rome Tor Vergata and others  Germany",
+      "country": "Italy",
+      "number_of_offers": "3",
+      "locations": "Number of offers: 3, Italy, University of Rome Tor Vergata and others Number of offers: 2, Germany, Friedrich-Alexander-Universität Erlangen-Nürnberg Number of offers: 2, Spain, CIC biomaGUNE Number of offers: 1, Germany, Universitätsklinikum Erlangen Number of offers: 2, France, CEA Number of offers: 1, Croatia, University of Zagreb – FER Number of offers: 1, United Kingdom, University of Glasgow Number of offers: 1, Italy, Corticale SRL",
+      "research_field": "Physics > Chemical physics Computer science > Other Engineering Biological sciences Neurosciences",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-03",
+      "deadline": "2027-01-15T22:59:00+00:00",
+      "deadline_display": "15 Jan 2027 - 23:59 (Europe/Rome)",
+      "start_date": "1 Apr 2027",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "101312808",
+      "url": "https://euraxess.ec.europa.eu/jobs/485021",
+      "detail_available": "yes",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -443,7 +469,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480925",
       "detail_available": "yes",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -469,7 +495,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480923",
       "detail_available": "yes",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -495,7 +521,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474822",
       "detail_available": "yes",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -521,7 +547,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480663",
       "detail_available": "yes",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -547,7 +573,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480645",
       "detail_available": "yes",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -573,7 +599,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476248",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -599,7 +625,189 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476187",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "485299",
+      "title": "2 doctoral positions at CIC bioGUNE as part of the ProofReading Doctoral Network",
+      "organisation": "Asociación Centro de Investigación Cooperativa en Biociencias - CIC bioGUNE",
+      "host_institution": "Rosa Barrio and James D Sutherland Lab. Asociación Centro de Investigación Cooperativa en Biociencias (CIC bioGUNE)",
+      "country": "Spain",
+      "number_of_offers": "2",
+      "locations": "Number of offers: 2, Spain, Rosa Barrio and James D Sutherland Lab. Asociación Centro de Investigación Cooperativa en Biociencias (CIC bioGUNE), Derio, 48160, Bizkaia",
+      "research_field": "Biological sciences > Biology Chemistry > Biochemistry Chemistry > Molecular chemistry",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-04",
+      "deadline": "2027-02-28T22:59:00+00:00",
+      "deadline_display": "28 Feb 2027 - 23:59 (Europe/Madrid)",
+      "start_date": "",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "101311289",
+      "url": "https://euraxess.ec.europa.eu/jobs/485299",
+      "detail_available": "yes",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "485330",
+      "title": "Doctoral position at AstraZeneca UK as part of the ProofReading Doctoral Network",
+      "organisation": "Asociación Centro de Investigación Cooperativa en Biociencias - CIC bioGUNE",
+      "host_institution": "AstraZeneca UK Ltd",
+      "country": "United Kingdom",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, United Kingdom, AstraZeneca UK Ltd",
+      "research_field": "Biological sciences > Biology Chemistry > Biochemistry Chemistry > Molecular chemistry",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-04",
+      "deadline": "2027-02-28T22:59:59+00:00",
+      "deadline_display": "28 Feb 2027 - 23:59 (Europe/Madrid)",
+      "start_date": "",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "101311289",
+      "url": "https://euraxess.ec.europa.eu/jobs/485330",
+      "detail_available": "yes",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "485322",
+      "title": "Doctoral position at the University of Milan as part of the ProofReading Doctoral Network",
+      "organisation": "Asociación Centro de Investigación Cooperativa en Biociencias - CIC bioGUNE",
+      "host_institution": "University of Milan",
+      "country": "Italy",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, Italy, University of Milan",
+      "research_field": "Biological sciences > Biology Chemistry > Biochemistry Chemistry > Molecular chemistry",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-04",
+      "deadline": "2027-02-28T22:59:59+00:00",
+      "deadline_display": "28 Feb 2027 - 23:59 (Europe/Madrid)",
+      "start_date": "",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "101311289",
+      "url": "https://euraxess.ec.europa.eu/jobs/485322",
+      "detail_available": "yes",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "485317",
+      "title": "Doctoral position at the Universitat de Barcelona as part of the ProofReading Doctoral Network",
+      "organisation": "Asociación Centro de Investigación Cooperativa en Biociencias - CIC bioGUNE",
+      "host_institution": "Universitat de Barcelona",
+      "country": "Spain",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, Spain, Universitat de Barcelona, Barcelona",
+      "research_field": "Biological sciences > Biology Chemistry > Biochemistry Chemistry > Molecular chemistry",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-04",
+      "deadline": "2027-02-28T22:59:59+00:00",
+      "deadline_display": "28 Feb 2027 - 23:59 (Europe/Madrid)",
+      "start_date": "",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "101311289",
+      "url": "https://euraxess.ec.europa.eu/jobs/485317",
+      "detail_available": "yes",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "485305",
+      "title": "Doctoral position at the CNRS as part of the ProofReading Doctoral Network",
+      "organisation": "Asociación Centro de Investigación Cooperativa en Biociencias - CIC bioGUNE",
+      "host_institution": "LCC - CNRS",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, LCC - CNRS, TOULOUSE, 31400",
+      "research_field": "Biological sciences > Biology Chemistry > Biochemistry Chemistry > Molecular chemistry",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-04",
+      "deadline": "2027-02-28T22:59:59+00:00",
+      "deadline_display": "28 Feb 2027 - 23:59 (Europe/Paris)",
+      "start_date": "",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "101311289",
+      "url": "https://euraxess.ec.europa.eu/jobs/485305",
+      "detail_available": "yes",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "484600",
+      "title": "Doctoral Network (DN) ProofReading is opening 11 PhD positions (36 months) for highly motivated doctoral candidates.",
+      "organisation": "Asociación Centro de Investigación Cooperativa en Biociencias - CIC bioGUNE",
+      "host_institution": "Rosa Barrio and James D Sutherland Lab. Asociación Centro de Investigación Cooperativa en Biociencias (CIC bioGUNE)",
+      "country": "Spain",
+      "number_of_offers": "2",
+      "locations": "Number of offers: 2, Spain, Rosa Barrio and James D Sutherland Lab. Asociación Centro de Investigación Cooperativa en Biociencias (CIC bioGUNE), Derio, 48160, Bizkaia Number of offers: 1, France, Manuel S Rodriguez Lab. Centre National de la Recherche Scientifique (CNRS), Toulouse Number of offers: 1, Germany, Olalla Vazquez Lab. Philipps-Universität Marburg (UMR), Marburg Number of offers: 1, Germany, Ivan Dikic Lab. Johann Wolfgang Goethe Universitaet Frankfurt am Main / Goethe University Frankfurt (GUF), Frankfurt Number of offers: 1, Spain, Carles Galdeano Lab. Universitat de Barcelona (UB), Barcelona Number of offers: 1, Austria, Tim Clausen Lab. Research Institute of Molecular Pathology (IMP) , Vienna Number of offers: 1, Italy, Simona Polo Lab. University of Milan (UMIL), IFOM-ETS, Milan Number of offers: 1, Germany, Wouter Engelen, Bruker Dynamic Biosensors. Bruker Daltonics GmbH & Co. KG, Munich Number of offers: 1, United Kingdom, Gustavo J Gutierrez, The Discovery Centre (DISC). AstraZeneca UK Ltd (AZ-UK), Cambridge Number of offers: 1, Switzerland, Nicolas Thomä Lab. École Polytechnique Fédérale de Lausanne (EPFL), Lausanne",
+      "research_field": "Biological sciences > Biology Chemistry > Biochemistry Chemistry > Molecular chemistry",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-02",
+      "deadline": "2027-02-28T22:59:59+00:00",
+      "deadline_display": "28 Feb 2027 - 23:59 (Europe/Madrid)",
+      "start_date": "",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "101311289",
+      "url": "https://euraxess.ec.europa.eu/jobs/484600",
+      "detail_available": "yes",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "484677",
+      "title": "PhD position in Agentic Digital Twins for Self-Driving DBTL: Data-Driven Dynamics for Cell Factories Design",
+      "organisation": "CSIC",
+      "host_institution": "I2SYSBIO - CSIC",
+      "country": "Spain",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, Spain, I2SYSBIO - CSIC, Valencia",
+      "research_field": "Computer science > Modelling tools Engineering > Computer engineering Engineering > Control engineering Technology > Biotechnology",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-02",
+      "deadline": "2027-03-01T22:59:59+00:00",
+      "deadline_display": "1 Mar 2027 - 23:59 (Europe/Madrid)",
+      "start_date": "1 May 2027",
+      "employment_type": "Temporary",
+      "hours_per_week": "40",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/484677",
+      "detail_available": "yes",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-07"
     },
     {
       "source": "EURAXESS",
@@ -625,7 +833,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474248",
       "detail_available": "yes",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     }
   ]
 }

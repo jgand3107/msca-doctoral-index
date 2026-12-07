@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-11-30T17:39:38+00:00",
+  "generated_at": "2026-12-07T13:33:07+00:00",
   "msca_ok": true,
   "france_ok": true,
   "spain_ok": true,
   "industry_ok": true,
   "radar_ok": true,
+  "networks_ok": true,
   "deadlines_open_now": 5
 }
