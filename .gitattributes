@@ -2,6 +2,8 @@
 # version wholesale instead of line-merging (line-merging two versions of
 # these can silently interleave/duplicate records). Requires the one-liner
 # `git config merge.ours.driver true` (set in the workflow and locally).
-data/msca_doctoral_positions.json merge=ours
-data/msca_doctoral_positions.csv  merge=ours
-data/last_run.json                merge=ours
+# Covers every generated file in data/ (all tabs). annual_deadlines.csv is
+# hand-curated, so it is deliberately NOT listed and merges normally.
+data/*.json merge=ours
+data/*.csv  merge=ours
+data/annual_deadlines.csv -merge=ours

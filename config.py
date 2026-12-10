@@ -104,7 +104,7 @@ INDUSTRY_ORG_TYPES = [533, 537]
 TIER3_CSV_FILE = "industry_phd.csv"
 TIER3_JSON_FILE = "industry_phd.json"
 # Tab 2 (everything France): all life-science PhD in France
-# (EURAXESS France + doctorat.gouv.fr + LinkedIn).
+# (EURAXESS France + doctorat.gouv.fr).
 FRANCE_ENABLED = True
 FRANCE_COUNTRY_CODE = 793           # EURAXESS country code for France
 FRANCE_CSV_FILE = "france_phd.csv"

@@ -146,6 +146,24 @@
   MSCA_COUNTRIES / INDUSTRY_COUNTRIES.
 - Counts: MSCA 43, France 188, Spain 53, Industry 9, radar 7.
 
+### Nov to early Dec 2026 (backfilled 10 Dec)
+- Postdoc-titled listings mis-filed under R1 are dropped after validation (`is_postdoc`).
+- New MSCA Networks tab (`sources/euraxess_news.py`): open MSCA Doctoral Network calls
+  announced as EURAXESS news; throttling-aware, keeps last-good on degraded reads.
+- Auto-hide closed positions (`HIDE_CLOSED`, `MIN_DAYS_LEFT = 1`), also client-side.
+- IRB Barcelona annual-deadlines row set to the verified 2027 call (deadline 7 Jan 2027).
+
+### Thu, 10 Dec 2026 — Audit fixes
+- Cancer radar: removed the bare "vall d'hebron" alias (it tagged VHIR groups as VHIO);
+  added per-centre `exclude` terms (IRB Barcelona excludes Lleida/IRBLleida; VHIO excludes
+  VHIR); untitled doctorat.gouv offers are skipped.
+- `euraxess_news._parse_date`: no longer clamps every day to 28 (31 Jan stayed 28 Jan);
+  now clamps only overlong days to the month's real last day.
+- `.gitattributes`: `merge=ours` now covers every generated `data/*.csv|json` (was MSCA
+  files only); the hand-curated `annual_deadlines.csv` is excluded.
+- Stale text fixed: combined-report header (no NL/DE/CH), README title + MSCA Networks
+  tab, CLAUDE.md tab table (7 tabs), France config comment (no LinkedIn).
+
 ## Outstanding / Next
 - (Optional) GitHub Pages so the hosted reports auto-refresh weekly.
 - la Caixa deadlines are *expected* windows — verify against official pages yearly.

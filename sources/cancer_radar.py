@@ -22,6 +22,8 @@ from sources import euraxess, vhio, france
 
 # Each centre: canonical name, country, city, and aliases to match on.
 # Short aliases (<=5 chars) are matched on word boundaries to avoid false hits.
+# Optional "exclude": if any of these terms appears, the centre is NOT matched
+# (e.g. IRBLleida shares IRB Barcelona's Catalan name).
 CENTRES = [
     # --- France ---
     {"name": "Gustave Roussy", "country": "France", "city": "Villejuif (Paris)",
@@ -52,9 +54,13 @@ CENTRES = [
      "aliases": ["genetique humaine", "igh"]},
     # --- Spain ---
     {"name": "Vall d'Hebron Institute of Oncology (VHIO)", "country": "Spain", "city": "Barcelona",
-     "aliases": ["vhio", "vall d'hebron institute of oncology", "vall d hebron institute", "vall d'hebron"]},
+     # Not the bare "vall d'hebron": that also hits VHIR (the hospital's general
+     # research institute), whose groups are not oncology.
+     "aliases": ["vhio", "vall d'hebron institute of oncology", "vall d hebron institute of oncology"],
+     "exclude": ["vhir"]},
     {"name": "IRB Barcelona", "country": "Spain", "city": "Barcelona",
-     "aliases": ["irb barcelona", "institute for research in biomedicine", "institut de recerca biomedica"]},
+     "aliases": ["irb barcelona", "institute for research in biomedicine", "institut de recerca biomedica"],
+     "exclude": ["lleida", "irblleida"]},
     {"name": "CNIO", "country": "Spain", "city": "Madrid",
      "aliases": ["cnio", "centro nacional de investigaciones oncologicas", "spanish national cancer"]},
     {"name": "IDIBAPS / Hospital Clínic", "country": "Spain", "city": "Barcelona",
@@ -88,6 +94,8 @@ def match_centre(text: str, country: str | None = None):
     for c in CENTRES:
         if country and c["country"] != country:
             continue
+        if any(_norm(x) in t for x in c.get("exclude", [])):
+            continue
         for a in c["aliases"]:
             an = _norm(a)
             hit = (re.search(r"\b" + re.escape(an) + r"\b", t) if len(an) <= 5 else an in t)
@@ -106,6 +114,8 @@ def _from_doctorat(items):
         if not c:
             continue
         rec = france.doctorat_record(it, c["city"])
+        if not rec["title"]:          # untitled offers are useless in the report
+            continue
         rec["centre"] = c["name"]
         out.append(rec)
     return out

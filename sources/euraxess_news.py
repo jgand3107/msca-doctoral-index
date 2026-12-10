@@ -17,6 +17,7 @@ fetch each candidate's page to decide whether it is still open.
 """
 from __future__ import annotations
 
+import calendar
 import datetime
 import re
 import time
@@ -43,17 +44,24 @@ for _k, _v in list(_MONTHS.items()):
     _MONTHS[_k[:3]] = _v  # jan, feb, ...
 
 
+def _safe_date(y: int, mo: int, d: int):
+    """Build a date, clamping an overlong day (e.g. 31 Feb) to the month's last
+    day instead of shifting every late-month deadline to the 28th."""
+    try:
+        last = calendar.monthrange(y, mo)[1]
+        return datetime.date(y, mo, max(1, min(d, last)))
+    except ValueError:
+        return None
+
+
 def _parse_date(text: str):
     """'17 January 2027' / '17/01/2027' -> datetime.date, else None."""
     m = re.search(r"(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})", text or "")
     if m and m.group(2).lower() in _MONTHS:
-        return datetime.date(int(m.group(3)), _MONTHS[m.group(2).lower()], min(int(m.group(1)), 28))
+        return _safe_date(int(m.group(3)), _MONTHS[m.group(2).lower()], int(m.group(1)))
     m = re.search(r"(\d{1,2})[/.](\d{1,2})[/.](\d{4})", text or "")
     if m:
-        try:
-            return datetime.date(int(m.group(3)), int(m.group(2)), min(int(m.group(1)), 28))
-        except ValueError:
-            return None
+        return _safe_date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
     return None
 
 

@@ -4,7 +4,7 @@ Weekly scraper that collects **doctoral (PhD) positions in life sciences / biote
 and renders them into one tabbed HTML report. Owner: Juan Gandioli (biologist). **PhD only — never postdoc.**
 
 ## What it produces
-A single combined report, `scholarships_report.html`, with 6 tabs (all life-science/biotech only):
+A single combined report, `scholarships_report.html`, with 7 tabs (all life-science/biotech only):
 
 | Tab | Scope | Data file |
 |-----|-------|-----------|
@@ -13,7 +13,8 @@ A single combined report, `scholarships_report.html`, with 6 tabs (all life-scie
 | 3. Spain | *Everything* PhD in Spain (EURAXESS ES + VHIO + **la Caixa**) | `data/spain_phd.{csv,json}` |
 | 4. Industry | Industry/enterprise PhD in FR/ES | `data/industry_phd.{csv,json}` |
 | 5. Cancer centres | Radar over 25+5 curated institutes (ES & FR) | `data/cancer_centres_radar.{csv,json}` |
-| 6. Annual deadlines | Recurring schemes w/ estimated open/closed status | `data/annual_deadlines*.{csv,json}` |
+| 6. MSCA Networks | Open MSCA Doctoral Network calls (EURAXESS *news*), FR/ES/IT/UK host node | `data/msca_networks.{csv,json}` |
+| 7. Annual deadlines | Recurring schemes w/ estimated open/closed status | `data/annual_deadlines*.{csv,json}` |
 
 CSV + JSON are the machine-readable outputs (R reads them via raw GitHub URLs). The weekly
 GitHub Action (`.github/workflows/weekly.yml`) runs the whole thing and commits the refreshed data.
@@ -32,7 +33,7 @@ GitHub Action (`.github/workflows/weekly.yml`) runs the whole thing and commits 
 python run.py        # scrape all tabs -> writes data/*.csv + data/*.json
 python report.py     # render data/*.json -> scholarships_report.html (+ standalone reports)
 ```
-Per-tab debug flags: `--msca-only --france-only --spain-only --industry-only --radar-only`,
+Per-tab debug flags: `--msca-only --france-only --spain-only --industry-only --radar-only --networks-only`,
 plus `--no-details` (skip EURAXESS detail enrichment) and `--limit N`.
 
 **Run preference:** run the build in the **foreground** and report results ASAP — never silent-background.
@@ -47,12 +48,14 @@ when that happens, say so plainly and report the result the instant it finishes.
   reused across tabs. A network error in one source skips that tab (keeps last-good data) — it never
   crashes the whole build.
 - `sources/`: `euraxess.py`, `france.py` (EURAXESS FR + doctorat.gouv.fr), `spain.py` (EURAXESS ES +
-  `vhio.py` + `lacaixa.py`), `cancer_radar.py` (curated CENTRES list), `deadlines.py`.
+  `vhio.py` + `lacaixa.py`), `cancer_radar.py` (curated CENTRES list, with per-centre `exclude`
+  terms against look-alikes), `euraxess_news.py` (MSCA Doctoral Networks), `deadlines.py`.
 - doctorat.gouv.fr API: `https://app.doctorat.gouv.fr/api/propositions-these?...` (domain `"5"` =
   Biologie/médecine/santé). VHIO = Teamtailor board, title-only PhD matching to avoid staff jobs.
 
 ## Git / publishing
-- Data files use `.gitattributes merge=ours`; before any merge run `git config merge.ours.driver true`
+- All generated data files (`data/*.csv`, `data/*.json`, except the hand-curated
+  `annual_deadlines.csv`) use `.gitattributes merge=ours`; before any merge run `git config merge.ours.driver true`
   so generated files never get conflict-marker corruption.
 - `run_and_push.ps1` + the GitHub Action commit & push with a merge.ours retry. Push uses cached
   Git Credential Manager (gh CLI is **not** installed here).

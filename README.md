@@ -1,8 +1,9 @@
-# MSCA Doctoral Positions — weekly index
+# PhD Scholarship Tracker (life sciences): weekly index
 
-A small, free, self-updating index of **MSCA doctoral (PhD) positions** advertised
-on the [EURAXESS jobs portal](https://euraxess.ec.europa.eu/jobs/search). It scrapes
-every matching listing once a week and publishes a tidy table of the important dates
+A small, free, self-updating index of **doctoral (PhD) positions in life sciences**
+in France and Spain (plus MSCA/COFUND posts in France, Spain, Italy and the UK), from
+the [EURAXESS jobs portal](https://euraxess.ec.europa.eu/jobs/search), EURAXESS news,
+doctorat.gouv.fr, VHIO and la Caixa. It scrapes every matching listing once a week and publishes a tidy table of the important dates
 (when it **opened**, when it **closes**, and — when the portal exposes it — the
 **start date**), ready to read straight into R or Python.
 
@@ -38,7 +39,12 @@ Enterprise + SME/Start-up), life-science, in **France & Spain**.
 curated list of top cancer institutes in Spain & France (see
 `sources/cancer_radar.py` → `CENTRES`), via doctorat.gouv.fr + EURAXESS Spain + VHIO,
 matched by institute name/alias (an offer that never names its institute can slip
-through).
+through; per-centre `exclude` terms block look-alikes such as IRBLleida or VHIR).
+
+**6. MSCA Networks** (`data/msca_networks.*`): open MSCA **Doctoral Network** PhD
+calls. Consortia recruit on their own sites and only announce on EURAXESS *news*, so
+the jobs scrape misses them. Kept if life-science, still accepting, and with a host
+node in France, Spain, Italy or the UK (`config.NEWS_COUNTRIES`).
 
 **Annual deadlines** (`data/annual_deadlines.csv` + `_status.json`): curated big
 recurring schemes with expected windows, official links, and an estimated status.
@@ -46,7 +52,7 @@ recurring schemes with expected windows, official links, and an estimated status
 Country sets are in `config.py` (`MSCA_COUNTRIES`, `INDUSTRY_COUNTRIES`). Each
 EURAXESS facet set is scraped once per run and shared across tabs. Code lives in
 [`sources/`](sources/) (`euraxess`, `france`, `spain`, `vhio`, `lacaixa`,
-`cancer_radar`, `deadlines`); [`run.py`](run.py) orchestrates, [`report.py`](report.py)
+`cancer_radar`, `deadlines`, `euraxess_news`); [`run.py`](run.py) orchestrates, [`report.py`](report.py)
 builds the HTML.
 
 ## What you get
@@ -60,6 +66,7 @@ Regenerated on every run, in [`data/`](data/):
 | `spain_phd.csv` / `.json` | Everything Spain |
 | `industry_phd.csv` / `.json` | Industry (FR/ES) |
 | `cancer_centres_radar.csv` / `.json` | Cancer-centres radar |
+| `msca_networks.csv` / `.json` | MSCA Doctoral Networks (open calls) |
 | `annual_deadlines.csv` | Recurring-scheme calendar |
 
 ### Columns

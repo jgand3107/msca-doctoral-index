@@ -272,9 +272,10 @@ def render_combined(sections, deadlines, gen, repo):
 
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>PhD Scholarships Tracker</title>
+<meta name="claude:search" content="A tabbed tracker of open life-science PhD positions in France and Spain, plus MSCA doctoral posts and MSCA Doctoral Network calls. Each tab is a searchable, sortable table of positions with source, country, opening date, deadline and days left. A final tab lists recurring annual PhD schemes with an estimated open status. Also known as a scholarship board or doctoral vacancy list.">
 <style>{STYLE}</style></head><body><div class="wrap">
 <header><h1>PhD Scholarships Tracker — Life Sciences</h1>
-<p>All sources in one place · R1 doctoral · 7 countries (ES, FR, UK, DE, IT, NL, CH) · generated {esc(gen)}</p></header>
+<p>All sources in one place · PhD / R1 doctoral only · MSCA tabs: FR, ES, IT, UK · other tabs: France &amp; Spain · generated {esc(gen)}</p></header>
 <div class="tabs">{"".join(tabs)}</div>
 {"".join(panels)}
 <footer>Auto-updated weekly · <a href="{esc(repo)}">{esc(repo)}</a></footer>
