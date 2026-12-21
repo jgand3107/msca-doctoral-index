@@ -164,6 +164,17 @@
 - Stale text fixed: combined-report header (no NL/DE/CH), README title + MSCA Networks
   tab, CLAUDE.md tab table (7 tabs), France config comment (no LinkedIn).
 
+### Mon, 21 Dec 2026 — Radar domains, weekly-run fix, cancer-only FR/ES
+- Cancer radar: doctorat.gouv offers also matched by supervisor e-mail domain
+  (gustaveroussy.fr, curie.fr, pasteur.fr, igbmc.fr, institutimagine.org,
+  igh.cnrs.fr). Radar 9 -> 15 (5 Gustave Roussy, 2 Curie).
+- Weekly task was being killed (0xC000013A) on 14 and 21 Dec: 30-min time limit
+  vs ~30-40 min runs, with laptop Modern Standby time counting. Task limit raised
+  to 2 h and allowed on battery; run_and_push.ps1 now keeps the PC awake,
+  runs Python unbuffered and writes a UTF-8 log.
+- France & Spain tabs are now cancer-only (`FR_ES_CANCER_ONLY`, keyword "cancer",
+  accent-insensitive); la Caixa calls exempt.
+
 ## Outstanding / Next
 - (Optional) GitHub Pages so the hosted reports auto-refresh weekly.
 - la Caixa deadlines are *expected* windows — verify against official pages yearly.

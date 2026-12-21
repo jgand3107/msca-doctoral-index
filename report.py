@@ -327,8 +327,8 @@ def main():
     # Combined: all tabs in one tabbed document.
     combined = render_combined([
         ("t1", "MSCA", "MSCA/COFUND doctoral funding · France, Spain, Italy, UK", t1),
-        ("fr", "France", "Everything France · life-science PhD (EURAXESS + doctorat.gouv.fr)", tfr),
-        ("sp", "Spain", "Everything Spain · life-science PhD (EURAXESS + VHIO + la Caixa)", tsp),
+        ("fr", "France", "France · cancer-related life-science PhD (EURAXESS + doctorat.gouv.fr)", tfr),
+        ("sp", "Spain", "Spain · cancer-related life-science PhD (EURAXESS + VHIO) + la Caixa calls", tsp),
         ("in", "Industry", "Industry PhD in France & Spain (Large Enterprise / SME)", t3),
         ("cr", "Cancer centres", "Every PhD from the top cancer institutes (Spain & France)", tcr),
         ("nw", "MSCA Networks", "Open MSCA Doctoral Network PhD calls (life-science, still accepting) · apply on the consortium site", tnw),
@@ -340,8 +340,8 @@ def main():
     # Standalone single-tab reports (handy for sharing one view).
     for data, fname, title, sub in [
         (t1, "msca_report.html", "MSCA/COFUND — FR/ES/IT/UK", "MSCA doctoral funding"),
-        (tfr, "france_report.html", "France PhD — Life Sciences", "Everything France"),
-        (tsp, "spain_report.html", "Spain PhD — Life Sciences", "Everything Spain"),
+        (tfr, "france_report.html", "France PhD — Cancer", "Cancer-related life-science PhD in France"),
+        (tsp, "spain_report.html", "Spain PhD — Cancer", "Cancer-related life-science PhD in Spain"),
         (t3, "industry_report.html", "Industry PhD — FR/ES", "Company PhDs"),
         (tcr, "cancer_radar_report.html", "Cancer-Centre PhD Radar — Spain & France",
          "Every PhD from the top cancer institutes"),

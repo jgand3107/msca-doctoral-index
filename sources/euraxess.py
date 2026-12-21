@@ -244,6 +244,24 @@ def parse_card(card) -> dict | None:
     }
 
 
+def _fold(text: str) -> str:
+    """Lower-case and strip accents (cáncer -> cancer)."""
+    import unicodedata
+    return unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower()
+
+
+def is_cancer(text: str) -> bool:
+    """True if any configured cancer keyword appears (accent-insensitive)."""
+    t = _fold(text)
+    return any(_fold(kw) in t for kw in getattr(config, "CANCER_KEYWORDS", ["cancer"]))
+
+
+def record_text(r: dict) -> str:
+    """The searchable text of a listing-card record."""
+    return " ".join(str(r.get(k) or "") for k in (
+        "title", "research_field", "organisation", "host_institution", "locations"))
+
+
 def is_life_science(research_field: str) -> bool:
     """True if any field tag matches a configured life-science keyword."""
     low = (research_field or "").lower()

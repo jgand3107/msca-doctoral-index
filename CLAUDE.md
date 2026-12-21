@@ -9,8 +9,8 @@ A single combined report, `scholarships_report.html`, with 7 tabs (all life-scie
 | Tab | Scope | Data file |
 |-----|-------|-----------|
 | 1. MSCA | MSCA + COFUND funding, countries FR/ES/IT/UK | `data/msca_doctoral_positions.{csv,json}` |
-| 2. France | *Everything* PhD in France (EURAXESS FR + doctorat.gouv.fr) | `data/france_phd.{csv,json}` |
-| 3. Spain | *Everything* PhD in Spain (EURAXESS ES + VHIO + **la Caixa**) | `data/spain_phd.{csv,json}` |
+| 2. France | **Cancer-related** PhD in France (EURAXESS FR + doctorat.gouv.fr) | `data/france_phd.{csv,json}` |
+| 3. Spain | **Cancer-related** PhD in Spain (EURAXESS ES + VHIO) + **la Caixa** calls | `data/spain_phd.{csv,json}` |
 | 4. Industry | Industry/enterprise PhD in FR/ES | `data/industry_phd.{csv,json}` |
 | 5. Cancer centres | Radar over 25+5 curated institutes (ES & FR) | `data/cancer_centres_radar.{csv,json}` |
 | 6. MSCA Networks | Open MSCA Doctoral Network calls (EURAXESS *news*), FR/ES/IT/UK host node | `data/msca_networks.{csv,json}` |
@@ -23,7 +23,9 @@ GitHub Action (`.github/workflows/weekly.yml`) runs the whole thing and commits 
 - **PhD / doctoral / predoctoral only** — exclude postdoc (EURAXESS researcher profile = 447 / R1).
 - **Life-sciences/biotech only** (`config.LIFE_SCIENCES_ONLY = True`, keyword list in `config.py`).
 - **Netherlands is dropped everywhere** — do not re-add NL.
-- **Never drop la Caixa** — it lives in the Spain tab.
+- **Never drop la Caixa** — it lives in the Spain tab (exempt from the cancer filter).
+- **France & Spain tabs are cancer-only** (`config.FR_ES_CANCER_ONLY = True`, `CANCER_KEYWORDS = ["cancer"]`,
+  accent-insensitive). EURAXESS is matched on the listing card; doctorat.gouv on title + full project description.
 - **Auto-hide closed positions**: once a deadline reaches 0 days left it is removed from data *and*
   report (`config.HIDE_CLOSED = True`, `MIN_DAYS_LEFT = 1`). Also hidden client-side in the report.
 - All *what-to-scrape* knobs live in `config.py` (EURAXESS taxonomy term IDs). Edit there, not in scrapers.
@@ -49,7 +51,8 @@ when that happens, say so plainly and report the result the instant it finishes.
   crashes the whole build.
 - `sources/`: `euraxess.py`, `france.py` (EURAXESS FR + doctorat.gouv.fr), `spain.py` (EURAXESS ES +
   `vhio.py` + `lacaixa.py`), `cancer_radar.py` (curated CENTRES list, with per-centre `exclude`
-  terms against look-alikes), `euraxess_news.py` (MSCA Doctoral Networks), `deadlines.py`.
+  terms against look-alikes and `domains`: supervisor e-mail domains that catch doctorat.gouv offers
+  naming only the lab, e.g. Gustave Roussy units in Villejuif), `euraxess_news.py` (MSCA Doctoral Networks), `deadlines.py`.
 - doctorat.gouv.fr API: `https://app.doctorat.gouv.fr/api/propositions-these?...` (domain `"5"` =
   Biologie/médecine/santé). VHIO = Teamtailor board, title-only PhD matching to avoid staff jobs.
 

@@ -24,13 +24,14 @@ Each row carries a `source` column. The combined report has these tabs:
 **1. MSCA** (`data/msca_doctoral_positions.*`): EURAXESS **MSCA + COFUND** doctoral
 (R1, life-science) in **France, Spain, Italy, UK**.
 
-**2. France** (`data/france_phd.*`): **all** life-science PhD in France, from
+**2. France** (`data/france_phd.*`): **cancer-related** life-science PhD in France, from
 **EURAXESS France** + **doctorat.gouv.fr** (French national doctoral portal, JSON
 API, discipline "Biologie, médecine et santé").
 
-**3. Spain** (`data/spain_phd.*`): **all** life-science PhD in Spain, from
+**3. Spain** (`data/spain_phd.*`): **cancer-related** life-science PhD in Spain, from
 **EURAXESS Spain** + **VHIO** (Vall d'Hebron Institute of Oncology) + **la Caixa**
-INPhINIT tracked calls.
+INPhINIT tracked calls (always kept). The cancer filter (`FR_ES_CANCER_ONLY`,
+`CANCER_KEYWORDS` in `config.py`) keeps a position only if "cancer" appears in it.
 
 **4. Industry** (`data/industry_phd.*`): EURAXESS R1/PhD at companies (Large
 Enterprise + SME/Start-up), life-science, in **France & Spain**.

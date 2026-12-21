@@ -109,6 +109,14 @@ FRANCE_ENABLED = True
 FRANCE_COUNTRY_CODE = 793           # EURAXESS country code for France
 FRANCE_CSV_FILE = "france_phd.csv"
 FRANCE_JSON_FILE = "france_phd.json"
+# Cancer-only filter for Tab 2 (France) and Tab 3 (Spain): keep a position only
+# if one of CANCER_KEYWORDS appears in it (case- and accent-insensitive
+# substring, so "cancer" also catches cáncer, cancérologie, anticancéreux).
+# Searched text: EURAXESS = title, research field, organisation, host, location
+# (the listing card); doctorat.gouv.fr = title, lab, field, theme and the full
+# project description. la Caixa tracked calls are always kept (standing rule).
+FR_ES_CANCER_ONLY = True
+CANCER_KEYWORDS = ["cancer"]
 # Tab 3 (everything Spain): all life-science PhD in Spain
 # (EURAXESS Spain + VHIO + la Caixa).
 SPAIN_ENABLED = True

@@ -56,22 +56,46 @@ def doctorat_record(it, city, source="doctorat.gouv.fr"):
     }
 
 
+# doctorat.gouv fields that describe the project itself (used by the cancer
+# filter). Bibliography and collaboration lists are left out on purpose: they
+# mention other labs and papers, not what this thesis is about.
+DOCTORAT_TEXT_FIELDS = (
+    "theseTitre", "theseTitreAnglais", "domaine", "thematiqueRecherche",
+    "uniteRechercheLibelle", "ecoleDoctoraleLibelle", "contexte", "objectif",
+    "resume", "resumeAnglais", "resultatsAttendus",
+)
+
+
+def doctorat_text(it) -> str:
+    return " ".join(str(it.get(k) or "") for k in DOCTORAT_TEXT_FIELDS)
+
+
 def build(eur_records, doctorat_items, verbose=True):
-    """Everything-France: EURAXESS France (life-science) + doctorat.gouv (life-science)."""
-    out = []
+    """Everything-France: EURAXESS France (life-science) + doctorat.gouv (life-science).
+    With config.FR_ES_CANCER_ONLY, only cancer-related positions are kept."""
+    cancer_only = getattr(euraxess.config, "FR_ES_CANCER_ONLY", False)
+    out, dropped = [], 0
     for r in (eur_records or []):
         if euraxess.is_life_science(r.get("research_field", "")):
+            if cancer_only and not euraxess.is_cancer(euraxess.record_text(r)):
+                dropped += 1
+                continue
             r["source"] = "EURAXESS"
             out.append(r)
     n_eur = len(out)
     for it in (doctorat_items or []):
         if str(it.get("domaineScientifique")) != DOCTORAT_LIFE_CODE:
             continue
+        if cancer_only and not euraxess.is_cancer(doctorat_text(it)):
+            dropped += 1
+            continue
         city = (it.get("uniteRechercheVille") or it.get("etablissementVille") or "").title()
         rec = doctorat_record(it, city)
         rec["research_field"] = rec["research_field"] or "Biologie, médecine et santé"
         out.append(rec)
     if verbose:
-        print(f"  France: {len(out)} life-science PhD "
-              f"(EURAXESS {n_eur} + doctorat.gouv {len(out) - n_eur})")
+        label = "cancer-related life-science" if cancer_only else "life-science"
+        print(f"  France: {len(out)} {label} PhD "
+              f"(EURAXESS {n_eur} + doctorat.gouv {len(out) - n_eur})"
+              + (f"; {dropped} non-cancer dropped" if cancer_only else ""))
     return out

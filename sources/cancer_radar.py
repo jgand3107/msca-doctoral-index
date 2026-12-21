@@ -24,12 +24,16 @@ from sources import euraxess, vhio, france
 # Short aliases (<=5 chars) are matched on word boundaries to avoid false hits.
 # Optional "exclude": if any of these terms appears, the centre is NOT matched
 # (e.g. IRBLleida shares IRB Barcelona's Catalan name).
+# Optional "domains": supervisor e-mail domains on doctorat.gouv.fr offers. Many
+# offers name only the lab (e.g. "Biologie du Cancer et Métabolisme", Villejuif)
+# and never the institute, but the supervisor's address gives it away. Matching
+# the city instead would be wrong: Villejuif also hosts Paul-Brousse hospital labs.
 CENTRES = [
     # --- France ---
     {"name": "Gustave Roussy", "country": "France", "city": "Villejuif (Paris)",
-     "aliases": ["gustave roussy", "igr"]},
+     "aliases": ["gustave roussy", "igr"], "domains": ["gustaveroussy.fr"]},
     {"name": "Institut Curie", "country": "France", "city": "Paris",
-     "aliases": ["institut curie"]},
+     "aliases": ["institut curie"], "domains": ["curie.fr"]},
     {"name": "Centre Léon Bérard / CRCL", "country": "France", "city": "Lyon",
      "aliases": ["leon berard", "crcl", "cancer research cent", "cancerologie de lyon"]},
     {"name": "Centre de Recherche des Cordeliers", "country": "France", "city": "Paris",
@@ -43,15 +47,15 @@ CENTRES = [
     {"name": "Institut Cochin", "country": "France", "city": "Paris",
      "aliases": ["institut cochin"]},
     {"name": "IGBMC", "country": "France", "city": "Strasbourg",
-     "aliases": ["igbmc", "genetique et de biologie moleculaire"]},
+     "aliases": ["igbmc", "genetique et de biologie moleculaire"], "domains": ["igbmc.fr"]},
     {"name": "Institut Bergonié", "country": "France", "city": "Bordeaux",
      "aliases": ["bergonie"]},
     {"name": "Institut Pasteur", "country": "France", "city": "Paris",
-     "aliases": ["institut pasteur"]},
+     "aliases": ["institut pasteur"], "domains": ["pasteur.fr"]},
     {"name": "Institut Imagine / Necker", "country": "France", "city": "Paris",
-     "aliases": ["institut imagine", "imagine", "necker"]},
+     "aliases": ["institut imagine", "imagine", "necker"], "domains": ["institutimagine.org"]},
     {"name": "Institut de Génétique Humaine (IGH)", "country": "France", "city": "Montpellier",
-     "aliases": ["genetique humaine", "igh"]},
+     "aliases": ["genetique humaine", "igh"], "domains": ["igh.cnrs.fr"]},
     # --- Spain ---
     {"name": "Vall d'Hebron Institute of Oncology (VHIO)", "country": "Spain", "city": "Barcelona",
      # Not the bare "vall d'hebron": that also hits VHIR (the hospital's general
@@ -104,13 +108,29 @@ def match_centre(text: str, country: str | None = None):
     return None
 
 
+_EMAIL_FIELDS = ("directionTheseEmail", "codirectionTheseEmail", "deposantEmail")
+
+
+def match_domain(emails: str, country: str | None = None):
+    """Match a centre by supervisor e-mail domain (exact domain or subdomain)."""
+    doms = {d.lower() for d in re.findall(r"@([\w.-]+)", emails or "")}
+    for c in CENTRES:
+        if country and c["country"] != country:
+            continue
+        for want in c.get("domains", []):
+            if any(d == want or d.endswith("." + want) for d in doms):
+                return c
+    return None
+
+
 def _from_doctorat(items):
     out = []
     for it in (items or []):
         blob = " ".join(str(it.get(k) or "") for k in (
             "uniteRechercheLibelle", "etablissementLibelle",
             "uniteRechercheVille", "etablissementVille", "theseTitre"))
-        c = match_centre(blob, country="France")
+        c = match_centre(blob, country="France") or match_domain(
+            " ".join(str(it.get(k) or "") for k in _EMAIL_FIELDS), country="France")
         if not c:
             continue
         rec = france.doctorat_record(it, c["city"])
