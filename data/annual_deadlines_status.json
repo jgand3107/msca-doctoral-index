@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:28:30+00:00",
+  "generated_at": "2026-12-18T16:18:45+00:00",
   "note": "status is estimated from expected windows, not a live confirmation",
   "schemes": [
     {
@@ -39,7 +39,7 @@
       "url": "https://www.ukri.org",
       "notes": "Apply via Doctoral Training Partnership consortia at specific universities.",
       "status": "open",
-      "status_label": "Likely open now — deadline ~Dec 15"
+      "status_label": "Likely open now — deadline ~Jan 15"
     },
     {
       "scheme": "Wellcome Trust PhD Programmes",
@@ -53,19 +53,6 @@
       "notes": "4-year structured PhD programmes.",
       "status": "open",
       "status_label": "Likely open now — deadline ~Jan 15"
-    },
-    {
-      "scheme": "Institut Pasteur PPU International PhD",
-      "organisation": "Institut Pasteur",
-      "field": "Life sciences",
-      "countries": "FR",
-      "frequency": "Once a year",
-      "typical_opens": "Autumn",
-      "typical_deadline": "Early December",
-      "url": "https://www.pasteur.fr",
-      "notes": "Pasteur - Paris University International PhD Programme.",
-      "status": "open",
-      "status_label": "Likely open now — deadline ~Dec 15"
     },
     {
       "scheme": "Boehringer Ingelheim Fonds PhD Fellowship",
@@ -131,6 +118,19 @@
       "notes": "Tied to funded research projects.",
       "status": "upcoming",
       "status_label": "Opens ~Oct (deadline ~Oct)"
+    },
+    {
+      "scheme": "Institut Pasteur PPU International PhD",
+      "organisation": "Institut Pasteur",
+      "field": "Life sciences",
+      "countries": "FR",
+      "frequency": "Once a year",
+      "typical_opens": "Autumn",
+      "typical_deadline": "Early December",
+      "url": "https://www.pasteur.fr",
+      "notes": "Pasteur - Paris University International PhD Programme.",
+      "status": "upcoming",
+      "status_label": "Opens ~Oct (deadline ~Dec)"
     },
     {
       "scheme": "National PhD call (concorso di dottorato)",

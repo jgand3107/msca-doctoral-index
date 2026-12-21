@@ -1,164 +1,8 @@
 {
-  "generated_at": "2026-12-07T13:34:24+00:00",
+  "generated_at": "2026-12-18T16:18:45+00:00",
   "tier": "tab1-msca",
   "count": 32,
   "positions": [
-    {
-      "source": "EURAXESS",
-      "id": "471545",
-      "title": "Scalable Sterilization of Aerogel Carriers for Bioactive Food",
-      "organisation": "UNIVERSIDADE DE SANTIAGO DE COMPOSTELA",
-      "host_institution": "University of Santiago de Compostela",
-      "country": "Spain",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, Spain, University of Santiago de Compostela, Santiago de Compotela, 15782, A Coruña, Campus Vida s/n",
-      "research_field": "Pharmacological sciences Chemistry",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe - MSCA",
-      "programme_type": "MSCA",
-      "open_date": "2026-10-08",
-      "deadline": "2026-12-08T23:00:00+00:00",
-      "deadline_display": "9 Dec 2026 - 00:00 (Europe/Madrid)",
-      "start_date": "",
-      "employment_type": "Temporary",
-      "hours_per_week": "35",
-      "education_level": "Master Degree or equivalent",
-      "grant_agreement_number": "101312450",
-      "url": "https://euraxess.ec.europa.eu/jobs/471545",
-      "detail_available": "yes",
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "471538",
-      "title": "Bio-based Aerogels for Active & Safe Food Packaging",
-      "organisation": "UNIVERSIDADE DE SANTIAGO DE COMPOSTELA",
-      "host_institution": "University of Santiago de Compostela",
-      "country": "Spain",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, Spain, University of Santiago de Compostela, Santiago de Compotela, 15782, A Coruña, Campus Vida s/n",
-      "research_field": "Pharmacological sciences Chemistry",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe - MSCA",
-      "programme_type": "MSCA",
-      "open_date": "2026-10-08",
-      "deadline": "2026-12-08T23:00:00+00:00",
-      "deadline_display": "9 Dec 2026 - 00:00 (Europe/Madrid)",
-      "start_date": "",
-      "employment_type": "Temporary",
-      "hours_per_week": "35",
-      "education_level": "Master Degree or equivalent",
-      "grant_agreement_number": "101312450",
-      "url": "https://euraxess.ec.europa.eu/jobs/471538",
-      "detail_available": "yes",
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "472771",
-      "title": "Aerogels from Plant Residues as Active Absorbent Pads for Food Packaging",
-      "organisation": "University of Udine",
-      "host_institution": "University of Udine",
-      "country": "Italy",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, Italy, University of Udine, Udine, 33100, Udine, Via delle Scienze 206",
-      "research_field": "Agricultural sciences > Agricultural products",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe - MSCA",
-      "programme_type": "MSCA",
-      "open_date": "2026-10-14",
-      "deadline": "2026-12-09T22:59:00+00:00",
-      "deadline_display": "9 Dec 2026 - 23:59 (Europe/Rome)",
-      "start_date": "1 Mar 2027",
-      "employment_type": "Temporary",
-      "hours_per_week": "36",
-      "education_level": "Master Degree or equivalent",
-      "grant_agreement_number": "101312450",
-      "url": "https://euraxess.ec.europa.eu/jobs/472771",
-      "detail_available": "yes",
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "472760",
-      "title": "Porous Food Ingredients for Sensory Control and Healthier Diets",
-      "organisation": "University of Udine",
-      "host_institution": "University of Udine",
-      "country": "Italy",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, Italy, University of Udine, Udine, 33100, Udine, Via delle Scienze 206",
-      "research_field": "Agricultural sciences > Agricultural products",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe - MSCA",
-      "programme_type": "MSCA",
-      "open_date": "2026-10-14",
-      "deadline": "2026-12-09T22:59:00+00:00",
-      "deadline_display": "9 Dec 2026 - 23:59 (Europe/Rome)",
-      "start_date": "1 Mar 2027",
-      "employment_type": "Temporary",
-      "hours_per_week": "36",
-      "education_level": "Master Degree or equivalent",
-      "grant_agreement_number": "101312450",
-      "url": "https://euraxess.ec.europa.eu/jobs/472760",
-      "detail_available": "yes",
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "479356",
-      "title": "Optimisation of Functional Surfaces to Improve Localised Bone Interaction in Novel Polymeric Total Knee Replacement",
-      "organisation": "University of Huddersfield",
-      "host_institution": "University of Huddersfield",
-      "country": "United Kingdom",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, United Kingdom, University of Huddersfield, Huddersfield, HD1 3DH",
-      "research_field": "Engineering > Biomedical engineering",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe - MSCA",
-      "programme_type": "MSCA",
-      "open_date": "2026-11-10",
-      "deadline": "2026-12-11T23:59:59+00:00",
-      "deadline_display": "11 Dec 2026 - 23:59 (Europe/London)",
-      "start_date": "1 Apr 2027",
-      "employment_type": "Temporary",
-      "hours_per_week": "",
-      "education_level": "Undergraduate",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/479356",
-      "detail_available": "yes",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "480985",
-      "title": "DC9 - Investigating the effects of small molecule regulators of peroxisome function and dynamics on viral infections",
-      "organisation": "University of Southampton",
-      "host_institution": "University of Southampton",
-      "country": "United Kingdom",
-      "number_of_offers": "1",
-      "locations": "Number of offers: 1, United Kingdom, University of Southampton, Southampton, SO17 1BJ, Hampshire, Building 85, University Road, School of Biological Sciences University of Southampton",
-      "research_field": "Biological sciences > Biology Medical sciences > Medicine Engineering > Biomedical engineering Biological sciences > Biological engineering Medical sciences > Health sciences",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe - MSCA",
-      "programme_type": "MSCA",
-      "open_date": "2026-11-17",
-      "deadline": "2026-12-16T22:59:59+00:00",
-      "deadline_display": "16 Dec 2026 - 22:59 (Europe/London)",
-      "start_date": "16 Nov 2026",
-      "employment_type": "Temporary",
-      "hours_per_week": "35",
-      "education_level": "Master Degree or equivalent",
-      "grant_agreement_number": "101312114",
-      "url": "https://euraxess.ec.europa.eu/jobs/480985",
-      "detail_available": "yes",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
-    },
     {
       "source": "EURAXESS",
       "id": "473066",
@@ -181,9 +25,9 @@
       "education_level": "Master Degree or equivalent",
       "grant_agreement_number": "101311807",
       "url": "https://euraxess.ec.europa.eu/jobs/473066",
-      "detail_available": "yes",
+      "detail_available": "no",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -207,35 +51,9 @@
       "education_level": "Master Degree or equivalent",
       "grant_agreement_number": "101227124",
       "url": "https://euraxess.ec.europa.eu/jobs/419721",
-      "detail_available": "yes",
+      "detail_available": "no",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "source": "EURAXESS",
-      "id": "468049",
-      "title": "TERRA-MED – 33 Funded PhD Positions between France and Spain",
-      "organisation": "EUROREGIO",
-      "host_institution": "University of Toulouse",
-      "country": "France",
-      "number_of_offers": "8",
-      "locations": "Number of offers: 8, France, University of Toulouse, Toulouse, occitania Number of offers: 4, France, University of Montpellier, Montpellier, OCCITANIA Number of offers: 2, France, University of Perpignan Via Domitia Number of offers: 3, Spain, University of Girona, Girona Number of offers: 1, Spain, Autonomous University of Barcelona, Barcelona Number of offers: 2, Spain, Open University of Catalonia, Barcelona Number of offers: 1, Spain, Rovira i Virgili University, TARRAGONA Number of offers: 2, Spain, Ramon Llull University, BARCELONA Number of offers: 2, Spain, University of Vic – Central University of Catalonia, VIC Number of offers: 2, Spain, Institute of Chemical Research of Catalonia - ICIQ, TARRAGONA Number of offers: 2, Spain, Centre for Genomic Regulation, BARCELONA Number of offers: 4, Spain, University of the Balearic Islands, PALMA, BALEARIC ISLANDS",
-      "research_field": "Agricultural sciences Biological sciences Chemistry Computer science Engineering Environmental science Ethics in natural sciences Geosciences Technology > Biotechnology Sociology",
-      "researcher_profile": "First Stage Researcher (R1)",
-      "funding_programme": "Horizon Europe - MSCA",
-      "programme_type": "MSCA",
-      "open_date": "2026-09-24",
-      "deadline": "2026-12-31T14:00:00+00:00",
-      "deadline_display": "31 Dec 2026 - 14:00 (UTC)",
-      "start_date": "1 Sep 2027",
-      "employment_type": "Temporary",
-      "hours_per_week": "",
-      "education_level": "Master Degree or equivalent",
-      "grant_agreement_number": "",
-      "url": "https://euraxess.ec.europa.eu/jobs/468049",
-      "detail_available": "yes",
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -259,9 +77,9 @@
       "education_level": "Master Degree or equivalent",
       "grant_agreement_number": "101217387",
       "url": "https://euraxess.ec.europa.eu/jobs/470134",
-      "detail_available": "yes",
+      "detail_available": "no",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -287,7 +105,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/481632",
       "detail_available": "yes",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -313,7 +131,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/481927",
       "detail_available": "yes",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -339,7 +157,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480694",
       "detail_available": "yes",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -365,7 +183,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480605",
       "detail_available": "yes",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -391,7 +209,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/483703",
       "detail_available": "yes",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -417,7 +235,33 @@
       "url": "https://euraxess.ec.europa.eu/jobs/483659",
       "detail_available": "yes",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "487216",
+      "title": "Call for PhD 9 fellowship (DC9) of MSCA-DN project LLIMIT",
+      "organisation": "université joseph fourier",
+      "host_institution": "Institut de Biologie Structurale",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, Institut de Biologie Structurale, University Grenoble Alpes, Grenoble, 38044, 71 avenue des Martyrs",
+      "research_field": "Chemistry > Biochemistry Biological sciences > Biology",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-13",
+      "deadline": "2027-01-15T22:55:00+00:00",
+      "deadline_display": "15 Jan 2027 - 23:55 (Europe/Paris)",
+      "start_date": "1 Apr 2027",
+      "employment_type": "Temporary",
+      "hours_per_week": "37.45",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "101311719",
+      "url": "https://euraxess.ec.europa.eu/jobs/487216",
+      "detail_available": "yes",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -443,7 +287,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/485021",
       "detail_available": "yes",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -469,7 +313,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480925",
       "detail_available": "yes",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -495,7 +339,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480923",
       "detail_available": "yes",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -519,9 +363,9 @@
       "education_level": "Master Degree or equivalent",
       "grant_agreement_number": "101312168",
       "url": "https://euraxess.ec.europa.eu/jobs/474822",
-      "detail_available": "yes",
+      "detail_available": "no",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -547,7 +391,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480663",
       "detail_available": "yes",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -573,7 +417,163 @@
       "url": "https://euraxess.ec.europa.eu/jobs/480645",
       "detail_available": "yes",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "488343",
+      "title": "PhD Estudent position MELIS-PREDOCTORAL-2026-05",
+      "organisation": "Universitat Pompeu Fabra",
+      "host_institution": "Universitat Pompeu Fabra",
+      "country": "Spain",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, Spain, Universitat Pompeu Fabra, Barcelona, 08003, Barcelona, Dr. Aiguader, 88",
+      "research_field": "Biological sciences",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-17",
+      "deadline": "2027-01-31T22:59:59+00:00",
+      "deadline_display": "31 Jan 2027 - 23:59 (Europe/Madrid)",
+      "start_date": "1 Apr 2027",
+      "employment_type": "Temporary",
+      "hours_per_week": "37.5",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "101312304",
+      "url": "https://euraxess.ec.europa.eu/jobs/488343",
+      "detail_available": "yes",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "485980",
+      "title": "MSCA PhD position in anti-viral drug discovery against mosquito-borne diseases",
+      "organisation": "French National Research Institute for Sustainable Development",
+      "host_institution": "Institut de Recherche pour le Dévelopement",
+      "country": "France",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, France, Institut de Recherche pour le Dévelopement, Montpellier, 34394, 911, avenue agropolis",
+      "research_field": "Biological sciences > Biology Biological sciences > Laboratory animal science",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-08",
+      "deadline": "2027-02-01T12:01:01+00:00",
+      "deadline_display": "1 Feb 2027 - 13:01 (Europe/Paris)",
+      "start_date": "1 Apr 2027",
+      "employment_type": "Temporary",
+      "hours_per_week": "39",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/485980",
+      "detail_available": "yes",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "485786",
+      "title": "Call for 13 PhD/Dr.rer.nat. positions within the MSCA DN project GlycoAxis",
+      "organisation": "University of Naples Federico II",
+      "host_institution": "UNIVERSITA DEGLI STUDI DI NAPOLI FEDERICO II (UNINA)  Germany",
+      "country": "Italy",
+      "number_of_offers": "2",
+      "locations": "Number of offers: 2, Italy, UNIVERSITA DEGLI STUDI DI NAPOLI FEDERICO II (UNINA) Number of offers: 1, Germany, UNIVERSITAET MUENSTER (UMU) Number of offers: 1, Spain, AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS (CSIC) Number of offers: 1, United Kingdom, THE UNIVERSITY OF MANCHESTER (UMA) Number of offers: 1, Finland, HELSINGIN YLIOPISTO (UH) Number of offers: 1, Luxembourg, UNIVERSITE DU LUXEMBOURG (ULUX) Number of offers: 1, Switzerland, UNIVERSITAET BERN (UBE) Number of offers: 1, Germany, LUDWIG-MAXIMILIANS-UNIVERSITAET MUENCHEN (LMU) Number of offers: 1, Italy, BIOMIMX SRL (BX) Number of offers: 2, Belgium, UNIVERSITE DE NAMUR (UNAM) Number of offers: 1, Germany, GLYCOUNIVERSE GMBH & CO. KOMMANDITGESELLSCHAFT AUF AKTIEN (GCU)",
+      "research_field": "Chemistry > Organic chemistry Chemistry > Biochemistry Chemistry > Structural chemistry Chemistry > Computational chemistry Biological sciences > Biology Biological sciences > Laboratory animal science Biological sciences > Biological engineering Computer science > 3 D modelling Computer science > Modelling tools Computer science > Other Neurosciences > Neurobiology Neurosciences > Other Medical sciences > Health sciences Physics > Computational physics Biological sciences > Other Medical sciences > Other Neurosciences > Neurophysiology Technology > Biotechnology",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-07",
+      "deadline": "2027-02-01T22:59:00+00:00",
+      "deadline_display": "1 Feb 2027 - 23:59 (Europe/Rome)",
+      "start_date": "",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/485786",
+      "detail_available": "yes",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "486481",
+      "title": "New methods to non-invasively monitor organisms and the presence of marine litter and its fate",
+      "organisation": "CNR-ISMAR (Consiglio Nazionale delle Ricerche - Istituto di Scienze Marine)",
+      "host_institution": "Istituto di Scienze Marine Consiglio Nazionale delle Ricerche Sede di Bologna",
+      "country": "Italy",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, Italy, Istituto di Scienze Marine Consiglio Nazionale delle Ricerche Sede di Bologna, Venice, 30122, Venice, Arsenale, Tesa 104, Castello 2737/F",
+      "research_field": "Geosciences > Geology Biological sciences > Biology Environmental science > Earth science Environmental science > Ecology Physics > Acoustics",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-10",
+      "deadline": "2027-02-15T22:59:00+00:00",
+      "deadline_display": "15 Feb 2027 - 23:59 (Europe/Rome)",
+      "start_date": "",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/486481",
+      "detail_available": "yes",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "484920",
+      "title": "Cost-efficient technologies to monitor coastal and deep-sea restoration achievements",
+      "organisation": "CNR-ISMAR (Consiglio Nazionale delle Ricerche - Istituto di Scienze Marine)",
+      "host_institution": "Istituto di Scienze Marine Consiglio Nazionale delle Ricerche Sede di Bologna",
+      "country": "Italy",
+      "number_of_offers": "1",
+      "locations": "Number of offers: 1, Italy, Istituto di Scienze Marine Consiglio Nazionale delle Ricerche Sede di Bologna, Bologna, 40129, Bologna, Via Gobetti, 101",
+      "research_field": "Geosciences > Geology Biological sciences > Biodiversity Biological sciences > Biology Environmental science > Ecology Environmental science > Earth science",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe - MSCA",
+      "programme_type": "MSCA",
+      "open_date": "2026-12-03",
+      "deadline": "2027-02-15T22:59:00+00:00",
+      "deadline_display": "15 Feb 2027 - 23:59 (Europe/Rome)",
+      "start_date": "",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/484920",
+      "detail_available": "yes",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "source": "EURAXESS",
+      "id": "486239",
+      "title": "MSCA-COFUND SynBio-CSIC Doctoral Program - Second Call for Applications – 11 doctoral positions",
+      "organisation": "Center for Biological Research \"Margarita Salas\"-CSIC",
+      "host_institution": "CIB Margarita Salas CSIC",
+      "country": "Spain",
+      "number_of_offers": "2",
+      "locations": "Number of offers: 2, Spain, CIB Margarita Salas CSIC, Madrid , 28040, Madrid, Ramiro de Maeztu 9 Number of offers: 3, Spain, CNB: Centro Nacional de Biotecnología – Madrid, Madrid, 28049, Madrid, Calle Darwin, 3, Campus de Cantoblanco (UAM), 28049 Madrid Number of offers: 1, Spain, I2SysBio: Instituto de Biología Integrativa y de Sistemas – Valencia, Paterna, 46980, Valencia, Parc Científic de la Universitat de València, C/ Catedrático Agustín Escardino, 9 Number of offers: 1, Spain, EEZ - Estación Experimental del Zaidín, Granada (Spain), Granada, 18008, Granada, Calle Profesor Albareda, 1 Number of offers: 1, Spain, IBBTEC: Instituto de Biomedicina y Biomedicina – Cantabria (Spain), Santander, 39011, Cantabria, C/ Albert Einstein, 22, Parque Científico y Tecnológico de Cantabria (PCTCAN) Number of offers: 1, Spain, IBVF - Instituto de Biologia Vegetal y Fotosíntesis, Sevilla (Spain), Sevilla , 41092, Sevilla, Avda. Américo Vespucio, 49 (Isla de la Cartuja) Number of offers: 1, Spain, BFI - Biofisika Institute (CSIC-EHU), Leioa, 48940, Bizkaia, Science Park of the EHU Barrio Sarriena s/n Number of offers: 1, Spain, IQF: Instituto de Química Física Blas Cabrera – Madrid, Madrid , 28006, Madrid, Serrano 119",
+      "research_field": "Biological sciences Chemistry Computer science Engineering",
+      "researcher_profile": "First Stage Researcher (R1)",
+      "funding_programme": "Horizon Europe – COFUND",
+      "programme_type": "COFUND",
+      "open_date": "2026-12-09",
+      "deadline": "2027-02-26T17:00:00+00:00",
+      "deadline_display": "26 Feb 2027 - 18:00 (Europe/Madrid)",
+      "start_date": "1 Dec 2026",
+      "employment_type": "Temporary",
+      "hours_per_week": "",
+      "education_level": "Master Degree or equivalent",
+      "grant_agreement_number": "",
+      "url": "https://euraxess.ec.europa.eu/jobs/486239",
+      "detail_available": "yes",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -599,7 +599,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/476248",
       "detail_available": "yes",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -623,9 +623,9 @@
       "education_level": "Master Degree or equivalent",
       "grant_agreement_number": "101217261",
       "url": "https://euraxess.ec.europa.eu/jobs/476187",
-      "detail_available": "yes",
+      "detail_available": "no",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -651,7 +651,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/485299",
       "detail_available": "yes",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -677,7 +677,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/485330",
       "detail_available": "yes",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -703,7 +703,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/485322",
       "detail_available": "yes",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -729,7 +729,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/485317",
       "detail_available": "yes",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -755,7 +755,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/485305",
       "detail_available": "yes",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -781,7 +781,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/484600",
       "detail_available": "yes",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -807,7 +807,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/484677",
       "detail_available": "yes",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     },
     {
       "source": "EURAXESS",
@@ -833,7 +833,7 @@
       "url": "https://euraxess.ec.europa.eu/jobs/474248",
       "detail_available": "yes",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-18"
     }
   ]
 }
